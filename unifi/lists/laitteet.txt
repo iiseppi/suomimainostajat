@@ -837,7 +837,6 @@ co-vcode-or.vivoglobal.com
 collection-location-livenet.trafficmanager.net
 collector.azure.cn
 collector.azure.microsoft.cloud
-comc4l7.pandora.xiaomi.com
 commerce.bing.com
 conf-in-dc.heytapdl.com
 conf-in-dc.heytapmobile.com
@@ -1150,7 +1149,6 @@ g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
-gallery.cdn.pandora.xiaomi.com
 gamebox.sec.intl.miui.com
 gamebox.sec.miui.com
 gateway.bingviz.microsoftapp.net

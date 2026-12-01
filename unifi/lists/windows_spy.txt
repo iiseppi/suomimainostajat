@@ -107,7 +107,6 @@ cs.dds.microsoft.com
 ctldl.windowsupdate.com
 da.xboxservices.com
 db3pap004.storage.live.com
-db5.settings.data.microsoft.com.akadns.net
 db5.wns.windows.com
 db5p.wns.windows.com
 decsitefinitycdn.blob.core.windows.net
