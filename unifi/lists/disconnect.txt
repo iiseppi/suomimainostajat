@@ -108,7 +108,6 @@ bannerflow.com
 bannerhost.com
 bannermarkt.nl
 banners.apnuk.com
-banners.ebay.com
 bannertesting.com
 bcfads.com
 bcmediagroup.com
@@ -157,6 +156,7 @@ crispmedia.com
 crispwireless.com
 ctnetwork.hu
 cubics.com
+danban.com
 deanmediagroup.com
 direct-xxx-access.com
 directtrack.com
@@ -178,6 +178,7 @@ esellerate.net
 etracker.de
 eu1.madsone.com
 european-toplist.de
+euroranking.de
 evidencecleanergold.com
 extractorandburner.com
 eyereturn.com
@@ -359,6 +360,7 @@ spywarenuker.com
 stats.suite101.com
 strikead.com
 suptullog.com
+switchadhub.com
 switchads.com
 takru.com
 tapgen.com
@@ -381,7 +383,6 @@ topsearcher.com
 topsite.lv
 totemcash.com
 touchads.com
-trademob.com
 trafficsecrets.com
 trekblue.com
 tremorvideo.com
