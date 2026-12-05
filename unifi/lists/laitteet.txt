@@ -33,6 +33,8 @@ aax-dtb-web-bids-geo.amazon-adsystem.com
 aax-dtb-web-geo-aax.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.com
+aax-dtb-web.amazon-adsystem.amazon.com
+aax-dtb-web.amazon-adsystem.com
 aax-eu-rtb-adx.amazon-adsystem.com
 aax-eu-rtb.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
@@ -584,7 +586,6 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 c-bingapis-com.dual-a-0034.a-msedge.net
-c-ring-fallback.msedge.net
 c-ring.msedge.net
 c.amazon-adsystem.com
 c.ar.msn.com
@@ -753,6 +754,7 @@ cloudconf-app-kz.heytapmobile.com
 cloudconf-app-la.heytapmobile.com
 cloudconf-app-lb.heytapmobile.com
 cloudconf-app-lk.heytapmobile.com
+cloudconf-app-lu.heytapmobile.com
 cloudconf-app-ly.heytapmobile.com
 cloudconf-app-ma.heytapmobile.com
 cloudconf-app-md.heytapmobile.com
@@ -944,7 +946,6 @@ dhfs-my.heytapimage.com
 dhfs-ph.heytapimage.com
 dhfs-th.oppomobile.com
 dhfs-vn.oppomobile.com
-dhfsf.oppomobile.com
 diagassets.apple.com
 diagassets.g.aaplimg.com
 diagmon-policy.samsungdm.com
@@ -1148,7 +1149,6 @@ g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
-gallery.cdn.pandora.xiaomi.com
 gamebox.sec.intl.miui.com
 gamebox.sec.miui.com
 gateway.bingviz.microsoftapp.net
@@ -1374,6 +1374,7 @@ in-apponrt-stsdk.vivoglobal.com
 in-apport-stsdk.vivoglobal.com
 in-apppnrt-stsdk.vivoglobal.com
 in-appprt-stsdk.vivoglobal.com
+in-asimov-leafs-events-data.trafficmanager.net
 in-cfg-stsdk.vivoglobal.com
 in-cota.vivoglobal.com
 in-ctdbonrt-stsdk.vivoglobal.com
@@ -1396,6 +1397,8 @@ in-protect-dev.sec.intl.miui.com
 in-prt-stsdk.vivoglobal.com
 in-rdx2-lgtvsdp-com.aws-prd.net
 in-rt-stsdk.vivoglobal.com
+in-st-exappupgrade.vivoglobal.com
+in-stsdk.vivoglobal.com
 in-third-appstore.vivoglobal.com
 in-timesync.vivoglobal.com
 in-vcode-api.vivoglobal.com
@@ -1522,7 +1525,6 @@ lk-ad-lgsmartad-com.aws-prd.net
 lk-info-lgsmartad-com.aws-prd.net
 ln-ring-fallback.msedge.net
 ln-ring.msedge.net
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-microsoft-com.b-0005.b-msedge.net
@@ -2290,6 +2292,7 @@ rtlog16-normal.tiktokv.com
 rtlog16-platform-useast5.us.tiktokv.com
 rtlog16-tmp-normal-useast1a.tiktokv.com
 rtlog17-normal-alisg.tiktokv.com
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog17-normal-useast1a.tiktokv.com
 rtlog17-normal-useast2a.tiktokv.com
 rtlog17-normal.tiktokv.com
@@ -2373,7 +2376,6 @@ ru-prt-stsdk.vivoglobal.com
 ru-rdx2-lgtvsdp-com.aws-prd.net
 ru-register.xmpush.global.xiaomi.com
 ru-romsp-unifyconfig.vivoglobal.com
-ru-rt-stsdk.vivoglobal.com
 ru-st-exappupgrade.vivoglobal.com
 ru-st-sl.vivoglobal.com
 ru-stsdk.vivoglobal.com
@@ -2435,7 +2437,6 @@ samsungads.adsmeasurement.com
 samsungads.com
 samsungafrica.demdex.net
 samsungafrica.tt.omtrdc.net
-samsungallstore.com
 samsungau.api.useinsider.com
 samsungau.demdex.net
 samsungbenelux.tt.omtrdc.net
@@ -2665,6 +2666,7 @@ sy-rdx2-lgtvsdp-com.aws-prd.net
 sys.tv.india.xiaomi.com
 sz-ad-lgsmartad-com.aws-prd.net
 sz-info-lgsmartad-com.aws-prd.net
+t-ring-fallback-s2.msedge.net
 t-ring-fallback.msedge.net
 t-ring-fallbacks1.msedge.net
 t-ring-s2.msedge.net
@@ -2883,7 +2885,6 @@ ureca.samsungapps.com
 us-ad-lgsmartad-com.aws-prd.net
 us-info-lgsmartad-com.aws-prd.net
 us-rdx2-lgtvsdp-com.aws-prd.net
-us-report.gras.samsungdm.com
 us.ekatox.com
 us.tv.global.mi.com
 us1-excel-telemetry.officeapps.live.com
