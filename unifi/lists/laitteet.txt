@@ -33,8 +33,6 @@ aax-dtb-web-bids-geo.amazon-adsystem.com
 aax-dtb-web-geo-aax.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.com
-aax-dtb-web.amazon-adsystem.amazon.com
-aax-dtb-web.amazon-adsystem.com
 aax-eu-rtb-adx.amazon-adsystem.com
 aax-eu-rtb.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
@@ -879,7 +877,6 @@ connect-drru.hispace.dbankcloud.cn
 connect-drru.hispace.dbankcloud.ru
 controller.india.xiaomi.com
 cota-service-sg.allawnos.com
-cpu.samsungelectronics.com
 cr-ad-lgsmartad-com.aws-prd.net
 cr-info-lgsmartad-com.aws-prd.net
 cr-rdx2-lgtvsdp-com.aws-prd.net
@@ -2100,6 +2097,7 @@ pa-ad-lgsmartad-com.aws-prd.net
 pa-info-lgsmartad-com.aws-prd.net
 pa-rdx2-lgtvsdp-com.aws-prd.net
 paa-reporting-advertising.amazon
+package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
 pandora.mi.com
 pangolin.snssdk.com
