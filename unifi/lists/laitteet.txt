@@ -537,6 +537,7 @@ bo-rdx2-lgtvsdp-com.aws-prd.net
 books-analytics-events.apple.com
 bossadmin.pandora.xiaomi.com
 box.pandora.xiaomi.com
+bpu.samsungelectronics.com
 br-ad-lgsmartad-com.aws-prd.net
 br-info-lgsmartad-com.aws-prd.net
 br-miuilog.sms.intl.xiaomi.com
@@ -584,6 +585,7 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 c-bingapis-com.dual-a-0034.a-msedge.net
+c-ring-fallback.msedge.net
 c-ring.msedge.net
 c.amazon-adsystem.com
 c.ar.msn.com
@@ -841,27 +843,6 @@ conf-in-dc.heytapdl.com
 conf-in-dc.heytapmobile.com
 conf-sg-dc.heytapdl.com
 confiant.msn.com
-conn-service-cn-03.allawntech.com
-conn-service-cn-04.allawntech.com
-conn-service-cn-05.allawntech.com
-conn-service-cn-07.allawntech.com
-conn-service-cn-08.allawntech.com
-conn-service-eu-03.allawnos.com
-conn-service-eu-04.allawnos.com
-conn-service-eu-05.allawnos.com
-conn-service-eu-07.allawnos.com
-conn-service-eu-08.allawnos.com
-conn-service-gl-01.allawntech.com
-conn-service-in-03.allawnos.com
-conn-service-in-04.allawnos.com
-conn-service-in-05.allawnos.com
-conn-service-in-07.allawnos.com
-conn-service-in-08.allawnos.com
-conn-service-us-03.allawnos.com
-conn-service-us-04.allawnos.com
-conn-service-us-05.allawnos.com
-conn-service-us-07.allawnos.com
-conn-service-us-08.allawnos.com
 conn1.coloros.com
 conn2.coloros.com
 conn3.coloros.com
@@ -1554,6 +1535,7 @@ location.us.tiktokv.com
 location16-normal-useastred.tiktokw.eu
 locationv16-normal-useastred.tiktokv.eu
 lockcard-service-in.allawnos.com
+log-abroad.avlyun.sec.miui.com
 log-boot.capcutapi.com
 log-dr.tiktokv.com
 log-dr.tiktokv.eu
@@ -1676,6 +1658,7 @@ logservice.hicloud.com
 logservice1.dbankcloud.com
 logservice1.hicloud.com
 logtrace.snssdk.com
+logupdate.avlyun.sec.miui.com
 lp.americas.business.samsung.com
 lp.apac.business.samsung.com
 lp.mkt-email.samsungsds.com
@@ -2436,6 +2419,7 @@ samsungads.adsmeasurement.com
 samsungads.com
 samsungafrica.demdex.net
 samsungafrica.tt.omtrdc.net
+samsungallstore.com
 samsungau.api.useinsider.com
 samsungau.demdex.net
 samsungbenelux.tt.omtrdc.net

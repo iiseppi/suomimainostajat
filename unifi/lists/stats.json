@@ -1,74 +1,74 @@
 {
-  "updated": "2026-12-07T12:05:52Z",
+  "updated": "2026-12-08T13:51:39Z",
   "lists": {
     "windows_spy.txt": {
       "entries": 434,
       "source_entries": 1283,
       "removed": {
         "no_answer": 33,
-        "nodata": 30,
+        "nodata": 29,
         "nxdomain": 683,
-        "servfail": 101,
+        "servfail": 102,
         "sinkhole": 2
       }
     },
     "windows_spy_ip.txt": {
-      "entries": 10,
+      "entries": 9,
       "source_entries": 167,
       "removed": {
-        "no_answer": 157
+        "no_answer": 158
       }
     },
     "mainokset.txt": {
-      "entries": 26741,
+      "entries": 27858,
       "source_entries": 45641,
       "removed": {
-        "no_answer": 3681,
-        "nodata": 1559,
-        "nxdomain": 12600,
-        "servfail": 964,
+        "no_answer": 2564,
+        "nodata": 1562,
+        "nxdomain": 12590,
+        "servfail": 971,
         "sinkhole": 96
       }
     },
     "disconnect.txt": {
-      "entries": 423,
+      "entries": 433,
       "source_entries": 915,
       "removed": {
-        "no_answer": 27,
-        "nodata": 46,
-        "nxdomain": 352,
+        "no_answer": 18,
+        "nodata": 47,
+        "nxdomain": 350,
         "servfail": 66,
         "sinkhole": 1
       }
     },
     "suomi_mainokset.txt": {
-      "entries": 22,
+      "entries": 24,
       "source_entries": 51,
       "removed": {
-        "no_answer": 9,
+        "no_answer": 7,
         "nodata": 2,
         "nxdomain": 18
       }
     },
     "laitteet.txt": {
-      "entries": 3026,
-      "source_entries": 3506,
+      "entries": 3010,
+      "source_entries": 3485,
       "removed": {
-        "no_answer": 225,
+        "no_answer": 220,
         "nodata": 136,
         "nxdomain": 87,
         "sinkhole": 32
       }
     },
     "host.txt": {
-      "entries": 18853,
+      "entries": 18625,
       "source_entries": 46018,
       "removed": {
-        "no_answer": 1228,
-        "nodata": 1837,
-        "nxdomain": 22690,
-        "servfail": 1383,
-        "sinkhole": 27
+        "no_answer": 1042,
+        "nodata": 1826,
+        "nxdomain": 23081,
+        "servfail": 1416,
+        "sinkhole": 28
       }
     },
     "ip.txt": {
