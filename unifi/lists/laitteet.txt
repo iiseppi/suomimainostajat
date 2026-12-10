@@ -33,8 +33,6 @@ aax-dtb-web-bids-geo.amazon-adsystem.com
 aax-dtb-web-geo-aax.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.com
-aax-dtb-web.amazon-adsystem.amazon.com
-aax-dtb-web.amazon-adsystem.com
 aax-eu-rtb-adx.amazon-adsystem.com
 aax-eu-rtb.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
@@ -412,7 +410,6 @@ appstore-trace-h5sdk.vivo.com.cn
 appstore.cdn.pandora.xiaomi.com
 appstore.pandora.xiaomi.com
 appstore.ptmi.gitv.tv
-apu.samsungelectronics.com
 ar-ad-lgsmartad-com.aws-prd.net
 ar-info-lgsmartad-com.aws-prd.net
 ar-rdx2-lgtvsdp-com.aws-prd.net
@@ -503,8 +500,6 @@ bb-info-lgsmartad-com.aws-prd.net
 bd-ad-lgsmartad-com.aws-prd.net
 bd-info-lgsmartad-com.aws-prd.net
 bd-rdx2-lgtvsdp-com.aws-prd.net
-bdapi-ads-in.heytapmobile.com
-bdapi-ads-sg.heytapmobile.com
 bds.snssdk.com
 be-ad-lgsmartad-com.aws-prd.net
 be-info-lgsmartad-com.aws-prd.net
@@ -540,7 +535,6 @@ bo-rdx2-lgtvsdp-com.aws-prd.net
 books-analytics-events.apple.com
 bossadmin.pandora.xiaomi.com
 box.pandora.xiaomi.com
-bpu.samsungelectronics.com
 br-ad-lgsmartad-com.aws-prd.net
 br-info-lgsmartad-com.aws-prd.net
 br-miuilog.sms.intl.xiaomi.com
@@ -1129,7 +1123,6 @@ g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
-gallery.cdn.pandora.xiaomi.com
 gamebox.sec.intl.miui.com
 gamebox.sec.miui.com
 gateway.bingviz.microsoftapp.net
@@ -2078,7 +2071,6 @@ pa-ad-lgsmartad-com.aws-prd.net
 pa-info-lgsmartad-com.aws-prd.net
 pa-rdx2-lgtvsdp-com.aws-prd.net
 paa-reporting-advertising.amazon
-package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
 pandora.mi.com
 pangolin.snssdk.com
@@ -3003,5 +2995,6 @@ zn9xowqszdbqtbfwx-seasamsung.siteintercept.qualtrics.com
 znewylzpqds1jt1sh-samsunggdc.siteintercept.qualtrics.com
 znexudtrhw0nwrmga-seasamsung.siteintercept.qualtrics.com
 zneysvtqyfhzf6n4p-samsungeurope.siteintercept.qualtrics.com
+zpu.samsungelectronics.com
 zw-ad-lgsmartad-com.aws-prd.net
 zw-info-lgsmartad-com.aws-prd.net
