@@ -33,6 +33,8 @@ aax-dtb-web-bids-geo.amazon-adsystem.com
 aax-dtb-web-geo-aax.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.com
+aax-dtb-web.amazon-adsystem.amazon.com
+aax-dtb-web.amazon-adsystem.com
 aax-eu-rtb-adx.amazon-adsystem.com
 aax-eu-rtb.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
@@ -1123,6 +1125,7 @@ g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
+gallery.cdn.pandora.xiaomi.com
 gamebox.sec.intl.miui.com
 gamebox.sec.miui.com
 gateway.bingviz.microsoftapp.net
@@ -2071,6 +2074,7 @@ pa-ad-lgsmartad-com.aws-prd.net
 pa-info-lgsmartad-com.aws-prd.net
 pa-rdx2-lgtvsdp-com.aws-prd.net
 paa-reporting-advertising.amazon
+package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
 pandora.mi.com
 pangolin.snssdk.com
@@ -2995,6 +2999,5 @@ zn9xowqszdbqtbfwx-seasamsung.siteintercept.qualtrics.com
 znewylzpqds1jt1sh-samsunggdc.siteintercept.qualtrics.com
 znexudtrhw0nwrmga-seasamsung.siteintercept.qualtrics.com
 zneysvtqyfhzf6n4p-samsungeurope.siteintercept.qualtrics.com
-zpu.samsungelectronics.com
 zw-ad-lgsmartad-com.aws-prd.net
 zw-info-lgsmartad-com.aws-prd.net

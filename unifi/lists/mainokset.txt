@@ -759,6 +759,7 @@
 3dstats.com
 3fns.com
 3gupload.112.2o7.net
+3guys1hammer.ws
 3lift.com
 3m.mediav.com
 3o9s.short.gy
@@ -993,6 +994,7 @@
 99bb.com
 99fh.com
 99livecam.com
+99x.com
 9ata.ero-advertising.com
 9e97cf8b099a.cdn4.forter.com
 9fingers.com
@@ -1279,6 +1281,7 @@ aa-metrics.hotpepper-gourmet.com
 aa-metrics.hotpepper.jp
 aa-metrics.jalan.net
 aa-metrics.minterior.jp
+aa-metrics.ponparemall.com
 aa-metrics.recruit-card.jp
 aa-metrics.restaurant-board.com
 aa-metrics.salonboard.com
@@ -1541,7 +1544,6 @@ ad-venture.com
 ad-visor.com
 ad-x.co.uk
 ad.123ads.nl
-ad.163.com
 ad.24h.com.vn
 ad.360in.com
 ad.360yield.com
@@ -1711,7 +1713,6 @@ ad.jp.doubleclick.net
 ad.jugem.jp
 ad.keenspace.com
 ad.kickasstorrents.com
-ad.koreadaily.com
 ad.kr.doubleclick.net
 ad.krutilka.ru
 ad.kw.doubleclick.net
@@ -1777,6 +1778,7 @@ ad.pr.ameba.jp
 ad.preferences.net
 ad.profiwin.de
 ad.propellerads.com
+ad.prv.pl
 ad.pt.doubleclick.net
 ad.qq.com
 ad.reachppc.com
@@ -1847,7 +1849,6 @@ ad.xmovies8.si
 ad.yam.com.tw
 ad.yieldlab.net
 ad.za.doubleclick.net
-ad.zet.net
 ad.ztylez.com
 ad0.api.ero-advertising.com
 ad0.banners.ero-advertising.com
@@ -2585,6 +2586,7 @@ adbutler.de
 adc-ad-assets.adtilt.com
 adc-serv.net
 adc.aavalue.com
+adc.flyermobi.com
 adc3-launch.adcolony.com
 adcanadian.com
 adcannyads.com
@@ -2747,6 +2749,7 @@ adingo.jp
 adintelligence.net
 adinterax.cnet.com.edgesuite.net
 adinterax.com
+adipex.24sws.ws
 adipexp.3xforum.ro
 adipics.com
 adireland.com
@@ -3075,7 +3078,6 @@ ads.adflight.com
 ads.adfox.ru
 ads.adfuzz.com
 ads.admarvel.com
-ads.admatrix.vn
 ads.administrator.de
 ads.adnet-media.net
 ads.adnet.am
@@ -3139,6 +3141,7 @@ ads.baoangiang.com.vn
 ads.baocantho.com.vn
 ads.baodatviet.vn
 ads.baolongan.vn
+ads.bb59.ru
 ads.bcnewsgroup.com
 ads.beliefnet.com
 ads.benefitspro.com
@@ -3191,6 +3194,7 @@ ads.cdnslate.com
 ads.cdrinfo.com
 ads.celtra.com
 ads.centraliprom.com
+ads.centralmedia.ws
 ads.cgnetworks.com
 ads.ch.adcenter.net
 ads.champs-elysees.com
@@ -3449,6 +3453,7 @@ ads.luno.net
 ads.lycos.fr
 ads.ma7.tv
 ads.madisonavenue.com
+ads.mail.bg
 ads.mainetoday.com
 ads.mamma.com
 ads.manager.bg
@@ -3577,6 +3582,7 @@ ads.psd2html.com
 ads.publicdisgrace.com
 ads.pubmatic.com
 ads.quoka.de
+ads.radar.bg
 ads.radio1.lv
 ads.ratemyprofessors.com
 ads.rcgroups.com
@@ -4309,6 +4315,7 @@ adsdk.adfarm1.adition.com
 adsdk.picooapps.com
 adsdk.yandex.ru
 adsearch.adkontekst.pl
+adsecxnet.ws
 adsee.jp
 adsend.de
 adsenger.com
@@ -4647,6 +4654,7 @@ adswizz-match.dotomi.com
 adswizz.com
 adsx.greystripe.com
 adsxyz.com
+adsy.mail.bg
 adsynergy.com
 adsys.adk2x.com
 adsys.insert.bg
@@ -4726,6 +4734,7 @@ adult.exitreturn.com
 adult.foxcounter.com
 adult.likevideo.jp
 adult.slotch.com
+adult.yellow-pages.ws
 adultadscash.com
 adultadvertising.com
 adultadworld.com
@@ -5023,6 +5032,7 @@ adwarecops.com
 adwaredeluxe.com
 adwarehunter.com
 adwarepro.com
+adwareremover.ws
 adwarereport.com
 adwaresafe.com
 adwaresafety.com
@@ -5145,7 +5155,6 @@ affiliate.baazee.com
 affiliate.bfashion.com
 affiliate.chiaki.vn
 affiliate.doteasy.com
-affiliate.exabytes.com.my
 affiliate.friendsearch.com
 affiliate.gmtracker.com
 affiliate.googleusercontent.com
@@ -5178,7 +5187,6 @@ affiliates.jeanharris.com
 affiliates.lifeselector.com
 affiliates.millnicmedia.com
 affiliates.net
-affiliates.neteller.com
 affiliates.nl
 affiliates.streamray.com
 affiliates.streetindex.com
@@ -5704,7 +5712,6 @@ analytics.mailmunch.co
 analytics.map.qq.com
 analytics.matchbin.com
 analytics.metalocator.com
-analytics.metrix.ir
 analytics.metro-cc.ru
 analytics.metro.com.kz
 analytics.mobiedu.vn
@@ -5847,6 +5854,7 @@ androidads4-8.adcolony.com
 androiddownload.net
 andromeda.iad-01.braze.com
 andromedawallet.com
+andyourbookmarks.ws
 andystand.com
 anephangja.com
 anepszava.com
@@ -6148,6 +6156,7 @@ api.localytics.com
 api.locuslabs.com
 api.lytics.io
 api.madkudu.com
+api.magmamobile.com
 api.maropost.com
 api.mgid.com
 api.mixpanel.com
@@ -6218,7 +6227,6 @@ api.swrve.com
 api.taboola.com
 api.tappx.com
 api.taps.io
-api.tapsell.ir
 api.tapstream.com
 api.target2sell.com
 api.theadex.com
@@ -6813,7 +6821,6 @@ aw.dw.impact-ad.jp
 aw.masterstats.com
 awarenesstech.122.2o7.net
 away.com
-awemedia.net
 awempire.com
 awin1.com
 awm-dream.com
@@ -7071,7 +7078,6 @@ banners.dir.bg
 banners.direction-x.com
 banners.dol.gr
 banners.dollarmachine.com
-banners.easydns.nl
 banners.ero-advertising.com
 banners.espiasadictos.com
 banners.freett.com
@@ -7523,7 +7529,6 @@ bluelithium.com
 bluemongoose.com
 bluesquirrel.com
 bluewhaleweb.com
-bluewin.wemfbox.ch
 bluezipper.com
 blushingbeast.com
 blushingbread.com
@@ -8571,7 +8576,6 @@ boffoadsapi.com
 boilingbeetle.com
 boilingmadsoup.com
 boksy.onet.pl
-bolero.wemfbox.ch
 boloz.com
 boltonadhuhufrtest.112.2o7.net
 bonappetit.com.112.2o7.net
@@ -8821,7 +8825,6 @@ c.betrad.com
 c.c.appier.net
 c.cfjump.com
 c.clicktale.net
-c.cnzz.com
 c.codeonclick.com
 c.company-target.com
 c.data.mob.com
@@ -8883,7 +8886,6 @@ c1.statcounter.com
 c1.teaser-goods.ru
 c1.thecounter.de
 c1.zedo.com
-c1.zxxds.net
 c10.statcounter.com
 c11.statcounter.com
 c11370896.c.youradexchange.com
@@ -8970,7 +8972,6 @@ c6.zedo.com
 c7.amazingcounters.com
 c7.statcounter.com
 c7.zedo.com
-c7.zxxds.net
 c8.amazingcounters.com
 c8.net.ua
 c8.statcounter.com
@@ -9512,6 +9513,7 @@ cdn.starseed.fr
 cdn.stat-rock.com
 cdn.static.zdbb.net
 cdn.steepto.com
+cdn.stickyadstv.com
 cdn.stroeerdigitalmedia.de
 cdn.surfcountor.com
 cdn.taboola.com
@@ -9902,7 +9904,6 @@ click.uber.com
 click.udimg.com
 click.v.visionlab.es
 click.vieon.vn
-click.zxxds.net
 click2.yllix.com
 click2.yottacash.com
 click2commission.gotrackier.com
@@ -9970,7 +9971,6 @@ clicksor.com
 clickspring.net
 clicktag.de
 clickthru.net
-clickthrutraffic.com
 clicktorrent.info
 clicktrace.info
 clicktrack.onlineemailmarketing.com
@@ -10035,7 +10035,6 @@ clit8.sextracker.de
 clit9.sextracker.be
 clit9.sextracker.de
 cliter.com
-clixpy.com
 clixtk.com
 clk.adgaterewards.com
 clk.ambientdsp.com
@@ -10386,6 +10385,7 @@ content.adnetinteractive.com
 content.adriver.ru
 content.aimatch.com
 content.cdn.targetspot.com
+content.clipster.ws
 content.contentspecific.com
 content.exoticads.com
 content.inhousedsp.com
@@ -10540,7 +10540,6 @@ counter.letssingit.com
 counter.megaindex.ru
 counter.mgid.com
 counter.mojgorod.ru
-counter.mtree.com
 counter.mycomputer.com
 counter.nope.dk
 counter.ntdvn.com
@@ -10680,8 +10679,8 @@ countus3.editeurjavascript.com
 countus4.editeurjavascript.com
 coupling-media.de
 couponchief.122.2o7.net
+courier.karelia.ru
 cover9.adultfriendfinder.com
-cowbelltime.com
 cox.deliveryengine.adswizz.com
 coxcommunications.sc.omtrdc.net
 coxhsi.112.2o7.net
@@ -11326,7 +11325,6 @@ dialxs.com
 dialxs.nl
 diamond-water.hk
 dianomi.com
-dicecandies.com
 dickssportinggoods.demdex.net
 did.ijinshan.com
 didna-d.openx.net
@@ -11878,6 +11876,7 @@ emxdgt.com
 emxdigital.com
 en-log.vietnamplus.vn
 en.ultrex.ru
+encountertracker.ws
 encyclopediabritannica.blueconic.net
 end.scorecardresearch.com
 energeticladybug.com
@@ -11914,6 +11913,7 @@ enquisite.com
 ensighten.com
 ent.mobileanjian.com
 entek.fr
+entercasino.com
 enterpriseapi.admicro.vn
 enterprisemediagroup.112.2o7.net
 enterprisenewsmedia.122.2o7.net
@@ -11967,6 +11967,7 @@ error.demdex.net
 error.fc2.com
 error.freewebsites.com
 error.hostinger.eu
+error.intuitext.ro
 error.pimproll.com
 errorception.com
 errors.imrworldwide.com
@@ -11992,7 +11993,6 @@ espndotcom.tt.omtrdc.net
 espresso-reklam.eu
 essaygiants.com
 estrategiavirtual.com
-esty.com
 et-eus.w.inmobi.com
 et-l.w.inmobi.com
 et-mycostcorewards.info
@@ -13318,6 +13318,7 @@ guannan.3322.net
 guardeddirection.com
 guardedschool.com
 guardian.amp.permutive.com
+guccimenjpsale.com
 gudja.iad-02.braze.com
 guess.mediav.com
 guest.adultfriendfinder.com
@@ -13415,7 +13416,6 @@ hbsdk-event.log.smaato.net
 hbx.media.net
 hchrmain.112.2o7.net
 hd.mmstat.com
-hdporium.com
 health-club.online
 healthfood.syoutikubai.com
 healthgrades.112.2o7.net
@@ -13452,7 +13452,6 @@ hfc195b.com
 hfrni.comfortykive.xyz
 hgads.com
 hghit.com
-hhcj.co.uk
 hhvdds.com
 hickoryfarms.112.2o7.net
 hickoryfarms.com.102.112.2o7.net
@@ -14049,7 +14048,6 @@ imiliving.122.2o7.net
 immanalytics.com
 immediatemedia.amp.permutive.com
 immensehoney.com
-immosct.wemfbox.ch
 imobile.socdm.com
 imonomy.com
 imp-adedge.i-mobile.co.jp
@@ -14199,7 +14197,6 @@ ingamesads.gameloft.com
 ingedus.fr
 ingest.in.signoz.cloud
 ingest.m2appmonitor.com
-ingest.vungle.com
 inginternetprod.112.2o7.net
 inhousedsp.com
 init.sms.mob.com
@@ -14521,7 +14518,6 @@ js.aiservice.vn
 js.appboycdn.com
 js.astrsk.net
 js.betburdaaffiliates.com
-js.bizographics.com
 js.blozoo.info
 js.bunchofads.com
 js.casalemedia.com
@@ -15117,6 +15113,7 @@ load.s3.amazonaws.com
 load.sumome.com
 load77.exelator.com
 loada.exelator.com
+loader.topadvert.ru
 loadesecoparc.co.uk
 loadeu.exelator.com
 loading-delivery2.com
@@ -15376,7 +15373,6 @@ lowervalues.com
 lowes.tt.omtrdc.net
 lowest-prices.eu
 lp.empire.goodgamestudios.com
-lp.ezdownloadpro.info
 lp.ncdownloader.com
 lp.novanet.vn
 lp.sexyadults.eu
@@ -15544,6 +15540,7 @@ makemoneyrobot.com
 malaysiaairlines.112.2o7.net
 maltiverse.lt.acemlnc.com
 mama.pipi.ne.jp
+man-live.ru
 manage.adtima.vn
 manage001.adtech.fr
 manage001.adtech.us
@@ -16179,7 +16176,6 @@ micpn.com
 micro.marketo.com
 microad.jp
 microad.vn
-microsof.wemfbox.ch
 microsoft.com.org
 microsoftadvertisingdevcenter.112.2o7.net
 microsoftconsumermarketing.112.2o7.net
@@ -16368,7 +16364,6 @@ monetize-api.coronalabs.com
 monetizepros.com
 monetizer101.com
 moneybot.net
-moneyh.wemfbox.ch
 moneyraid.com
 moneytree.sextracker.com
 monitor-stsdk.vivo.com.cn
@@ -16631,7 +16626,6 @@ mytee.fr
 mytheresa.commander1.com
 mytop-in.net
 mytraf.ru
-mytraff.com
 mztag.ad-indicator.com
 n-ad.work
 n-cdn.areyouahuman.com
@@ -17056,7 +17050,6 @@ nytva-nmz.ru
 nz.2.cqcounter.com
 nztv.prod.untd.com
 nzz.d3.sc.omtrdc.net
-nzz.wemfbox.ch
 o-oe.com
 o.cityads.com
 o.ebags.com
@@ -17124,6 +17117,7 @@ oceancloudhosts.com
 ociasb.adtiming.com
 oclaserver.com
 ocp.com.com
+octopuspop.com
 ocx.umeng.com
 ocxxx.com
 odb.outbrain.com
@@ -17207,6 +17201,7 @@ omniscbt.112.2o7.net
 omnistats.jetblue.com
 omniture.112.2o7.net
 omniture.chip.de
+omniture.secure.miisolutions.net
 omniture.stuff.co.nz
 omniture.theglobeandmail.com
 omniturebanners.112.2o7.net
@@ -17242,6 +17237,7 @@ onfluencer.net
 onlgc.voluumtrk.com
 online-casino.webpark.pl
 online-dn.com
+online-office365.com
 online.analytiks.click
 online.miarroba.com
 online.mobify.net
@@ -17332,6 +17328,7 @@ optchk.ayads.co
 optimaconsulting.com.au
 optimallimit.com
 optimix.asia
+optimize.innity.com
 optimize.ulinq.asia
 optimize.urekamedia.com
 optimized-by.4wnetwork.com
@@ -17579,7 +17576,6 @@ partner.googleadservices.com
 partner.knorex.com
 partner.loveplanet.ru
 partner.pelikan.cz
-partner.sbaffiliates.com
 partner.shareaholic.com
 partner.tagscreator.com
 partner.wapacz.pl
@@ -17592,7 +17588,6 @@ partnercash.de
 partnerhut.com
 partnerlinks.io
 partnerprogramma.bol.com
-partners.10bet.com
 partners.adklick.de
 partners.adultadworld.com
 partners.fanduel.com
@@ -18006,7 +18001,6 @@ plugin.mediavoice.com
 plugins.blueconic.net
 plugrush.com
 plus.link4link.com
-plus.tapsell.ir
 pluto.adcycle.com
 pm-gateway.supersonicads.com
 pm.w55c.net
@@ -18493,6 +18487,7 @@ pushstat.api.engagelab.cc
 pushtimize.com
 pushub.net
 pushwoosh.g5e.com
+pussybabes.net
 pv.vipads.cc
 pvt2202--deab86120ff311f1b0c142dde27851f2.web.val.run
 pw.cnzz.com
@@ -18531,6 +18526,7 @@ qc.5giay.vn
 qc.coccoc.com
 qc.coccoc.vn
 qc.designervn.net
+qc.japo.vn
 qc.violet.vn
 qccoccocmedia.vn
 qctop.com
@@ -18547,8 +18543,8 @@ qovoq.in
 qps.cint.com
 qqrp.adj.st
 qrcdownload.ibcustomerzone.com
-qs.wemfbox.ch
 qsearch.media.net
+qualityporn.biz
 quangcao.24h.com.vn
 quangcao.phanquang.vn
 quangcao.tuoitre.vn
@@ -18912,6 +18908,7 @@ revive.haskovo.net
 revive.netriota.hu
 revive.plays.bg
 reviveads.faktor.bg
+revotrack.revotas.com
 revprotect.com
 revrtb.com
 revsci.net
@@ -19062,7 +19059,6 @@ rtapi.abbi.io
 rtax.criteo.com
 rtb-ads.avazu.net
 rtb-csync.smartadserver.com
-rtb-lb-event-sjc.tubemogul.com
 rtb-use.mfadsrvr.com
 rtb-usw.mfadsrvr.com
 rtb.adcolony.com
@@ -19257,7 +19253,6 @@ s1.shinystat.it
 s1.trrsf.com
 s1.yicha.jp
 s1.zzz.vn
-s10.cnzz.com
 s10.flagcounter.com
 s10.hiadspaces.ero-advertising.com
 s10.hipaces.ero-advertising.com
@@ -19267,21 +19262,14 @@ s10.histas.ero-advertising.com
 s10.histats.com
 s10.histats.com.ero-advertising.com
 s101.cnzz.com
-s102.cnzz.com
 s103.cnzz.com
-s105.cnzz.com
 s106.cnzz.com
-s108.cnzz.com
-s109.cnzz.com
 s10paces.ero-advertising.com
-s11.cnzz.com
 s11.flagcounter.com
 s11.histats.com
 s11.j-a-net.jp
-s110.cnzz.com
 s111.cnzz.com
 s112.cnzz.com
-s113.cnzz.com
 s115.cnzz.com
 s118.cnzz.com
 s12.cnzz.com
@@ -19291,6 +19279,7 @@ s129js.histats.com
 s13.cnzz.com
 s13.j-a-net.jp
 s130.cnzz.com
+s131.cnzz.com
 s132.cnzz.com
 s1325.t.eloqua.com
 s137.cnzz.com
@@ -19315,6 +19304,7 @@ s2150.t.eloqua.com
 s22.cnzz.com
 s23.cnzz.com
 s24.cnzz.com
+s26.cnzz.com
 s28.cnzz.com
 s29.cnzz.com
 s2d6.com
@@ -19353,6 +19343,7 @@ s50.cnzz.com
 s51.cnzz.com
 s54.cnzz.com
 s6.textlink.vn
+s61.cnzz.com
 s62.cnzz.com
 s65.cnzz.com
 s66.cnzz.com
@@ -19361,16 +19352,20 @@ s69.cnzz.com
 s7.adaces.ero-advertising.com
 s7.cnzz.com
 s70.cnzz.com
+s76.cnzz.com
 s8.cnzz.com
 s80.cnzz.com
 s83.cnzz.com
 s84.cnzz.com
+s85.cnzz.com
 s89.cnzz.com
 s8t.teads.tv
+s9.cnzz.com
 s9.shinystat.com
 s92.cnzz.com
 s94.cnzz.com
 s95.cnzz.com
+s99.cnzz.com
 s9kkremkr0.com
 sa.aol.com.122.2o7.net
 sa.entireweb.com
@@ -19533,7 +19528,6 @@ scopelight.com
 scorecardresearch.com
 scottrade.112.2o7.net
 scounter.rambler.ru
-scout24.wemfbox.ch
 scr.kliksaya.com
 scratch2cash.com
 screechingfurniture.com
@@ -19800,6 +19794,7 @@ secure.flashtalking.com.edgekey.net
 secure.gaug.es
 secure.gooddata.com
 secure.insightexpressai.com
+secure.ivirtualcard.com
 secure.leadforensics.com
 secure.mainentrypoint.com
 secure.marketengines.com
@@ -19842,6 +19837,7 @@ seeder.igetget.com
 seekbang.com
 seeques.com
 seervicee.info
+seethisinaction.com
 seg.ad.gt
 seg.mmtro.com
 seg.sharethis.com
@@ -20013,6 +20009,7 @@ seward.net
 sexcounter.com
 sexualblondes.net
 sexwave.com
+sexy-ch.com
 seyatosan.iaigiri.com
 seznam.hit.gemius.pl
 sf.bizible.com
@@ -20109,7 +20106,6 @@ si.2.cqcounter.com
 si.adocean.pl
 si.appnext.com
 si.hit.gemius.pl
-si.wemfbox.ch
 sicksmash.com
 sideshow.directtrack.com
 siemens.d1.sc.omtrdc.net
@@ -20773,7 +20769,6 @@ sponsorpro.de
 sponsorships.net
 spookysleet.com
 spoonballoon.com
-sport1.wemfbox.ch
 sportaladbg.hit.gemius.pl
 sportingbeteur.adsrv.eacdn.com
 sportingnews.122.2o7.net
@@ -21294,7 +21289,6 @@ stats.superstats.com
 stats.sxp.smartclip.net
 stats.sysmesh.com
 stats.thoughtcatalog.com
-stats.topofblogs.com
 stats.townnews.com
 stats.tubemogul.com
 stats.tunt.lv
@@ -21310,6 +21304,7 @@ stats.wired.com
 stats.wordpress.com
 stats.wp.com
 stats.www.ibm.com
+stats.xxxkey.com
 stats.zaloapp.com
 stats.zmags.com
 stats.zotabox.com
@@ -21459,6 +21454,7 @@ superad2.com.sg
 superawesome.tv
 superbrewards.com
 superchichair.com
+superclix.de
 supercounters.com
 superfastcdn.com
 superficial.crwdcntrl.net
@@ -21499,7 +21495,9 @@ susi.adtech.us
 sutra.newzfind.com
 suxap.comfortykive.xyz
 suzukimotor.112.2o7.net
+sv-api-event.headlines.pw
 sv-api-lottery.headlines.pw
+sv-static-lottery.headlines.pw
 sv-static1-lottery.headlines.pw
 sv.isvn.space
 svava.eu
@@ -21519,7 +21517,6 @@ sweet-water.org
 swfhostltd.com
 swingslip.com
 swisscom.demdex.net
-swissinf.wemfbox.ch
 switch-app.net
 swordgoose.com
 sworkitads.herokuapp.com
@@ -21544,7 +21541,6 @@ synacor.112.2o7.net
 synad.nuffnang.com.sg
 synad2.nuffnang.com.ph
 synad2.nuffnang.com.sg
-sync-apsg.tidaltv.com.akadns.net
 sync-dsp.ad-m.asia
 sync-eb.ads.yieldmo.com
 sync-eu.connectad.io
@@ -21553,7 +21549,6 @@ sync-share.com
 sync-t1.taboola.com
 sync-tapi.admatrix.jp
 sync-tm.everesttech.net
-sync-usva.tidaltv.com.akadns.net
 sync.1rx.io
 sync.ad-stir.com
 sync.adap.tv
@@ -21599,7 +21594,6 @@ sync.taboola.com
 sync.teads.tv
 sync.teads.tv.edgekey.net
 sync.technoratimedia.com
-sync.tidaltv.com.akadns.net
 sync.tubemogul.com
 sync.upravel.com
 sync.vertamedia.com
@@ -22040,7 +22034,6 @@ themecounter.com
 themoneytizer.com
 theoremreach.com
 theotime.net
-thepiratetrader.com
 thepounder.com
 therapistla.com
 theredirect.net
@@ -22414,7 +22407,6 @@ track.popmog.com
 track.popsww.com
 track.pricespider.com
 track.privacyatclearbit.com
-track.promptfile.com
 track.pubmatic.com
 track.saigon.pro
 track.saygames.io
@@ -22483,7 +22475,6 @@ tracker.consumerpackage.net
 tracker.databrain.com
 tracker.edupia.vn
 tracker.ero-advertising.com
-tracker.fado.vn
 tracker.financialcontent.com
 tracker.fyber.com
 tracker.kantan-access.com
@@ -22533,7 +22524,6 @@ tracking.eclick.vn
 tracking.epicgames.com
 tracking.ero-advertising.com
 tracking.euroads.dk
-tracking.fado.vn
 tracking.fanbridge.com
 tracking.feedmob.com
 tracking.gapone.vn
@@ -23038,6 +23028,7 @@ us.bksn.se
 us.cqcounter.com
 us.dev.zeronaught.com
 us.info.lgsmartad.com
+us.mplis.gov.vn
 us.pixel.newscgp.com
 us.tags.newscgp.com
 us.tracking.justpremium.com
@@ -23127,7 +23118,6 @@ v2st.shinobi.jp
 v3-ads-st-vcdn.anthill.vn
 v3-st-vcdn.anthill.vn
 v3.toolbar.soso.com
-v4.cnzz.com
 v4r9z-3jgr1.ads.tremorhub.com
 v4r9z-fjydq.ads.tremorhub.com
 v5.cnzz.com
@@ -23135,7 +23125,6 @@ v6.mobilelog.upqzfile.com
 v6analytics.htmedia.in.edgekey.net
 v7.cdn.onthe.io
 v7.cnzz.com
-v9.cnzz.com
 v9banners-com.cdn.ampproject.org
 v9banners.com
 va-g2.gumgum.com
@@ -23646,7 +23635,6 @@ westjet.112.2o7.net
 westwickfarrow.122.2o7.net
 wetrack.it
 wetter.pushwoosh.com
-wetter.wemfbox.ch
 wewillrocknow.com
 wf.taboola.com
 wg.zaloapp.com
@@ -23771,6 +23759,7 @@ woobids.com
 woolyboys.com
 woopra.com
 wootric-eligibility.herokuapp.com
+worden.samenresultaat.nl
 wordpresscom.skimlinks.com
 workaccount.free.bg
 workdeadlinededicate.com
@@ -23909,6 +23898,7 @@ www.3d-icons.com
 www.3deepspace.com
 www.3ds.ero-advertising.com
 www.3dstats.com
+www.3guys1hammer.ws
 www.404errorpage.com
 www.404search.com
 www.40ch.com
@@ -24002,6 +23992,7 @@ www.adcanadian.com
 www.adcash.com
 www.adcell.de
 www.adchimp.com
+www.adcode.ws
 www.adcomplete.com
 www.adcycle.com
 www.addfreecounter.com
@@ -25210,7 +25201,6 @@ www.learningfound.com
 www.learntechno.com
 www.leklicht.net
 www.lemoncascadexq.name
-www.lemonparty.biz
 www.lemonparty.org
 www.lesben-pornos.cxa.de
 www.letssearch.com
@@ -25246,7 +25236,6 @@ www.liveperson.com
 www.livestat.com
 www.livewebstats.dk
 www.loading-delivery2.com
-www.loansfield.com
 www.loboclick.com
 www.localytics.com
 www.loggerx.com
@@ -25554,6 +25543,7 @@ www.phonenumberbook.com
 www.phorm.com
 www.phormlabs.com
 www.photo-ads.co.uk
+www.photomagicapp.com
 www.phpmyadmin.ero-advertising.com
 www.phpmyadmin.js.ero-advertising.com
 www.phukienthoitranggiare.com
@@ -25601,6 +25591,7 @@ www.porno-lesben.cxa.de
 www.pornoitalia.it
 www.pornsponsors.com
 www.portaldimensional.com
+www.postmasterbannernet.com
 www.postnewsads.com
 www.postsavings.com
 www.power-cleaner.com
@@ -25646,7 +25637,6 @@ www.pureadexchange.com
 www.pushdy.com
 www.pushdy.vn
 www.pushtimize.com
-www.pussybabes.net
 www.pythonpays.com
 www.qbittorrent.com
 www.qksrv.net
@@ -25783,7 +25773,6 @@ www.searchwe.com
 www.secretbehindporn.com
 www.securepaths.com
 www.securerunner.com
-www.securetabs.com
 www.securitymetrics.com
 www.securityscan.us
 www.securitystronghold.com
@@ -25961,6 +25950,7 @@ www.suckdude.com
 www.sudokuwhiz.com
 www.sun-inet.or.jp
 www.superbanner.org
+www.superclix.de
 www.superstat.info
 www.supportnestframe.uk
 www.supportwindowlane.uk
@@ -26181,6 +26171,7 @@ www.users.freenetname.co.uk
 www.usseek.com
 www.utarget.co.uk
 www.utgzlogin.com
+www.v61.com
 www.v9banners.com
 www.vads.net.vn
 www.vads.vn
@@ -26690,6 +26681,7 @@ yildun.iad-03.appboy.com
 yildun.iad-03.braze.com
 yj-a.p.adnxs.com
 yj.p.adnxs.com
+ykjure.com
 ykocr.comfortykive.xyz
 yllix.com
 yllvye.com
@@ -26781,7 +26773,6 @@ zeusclicks.com
 zevents.com
 zeydoo.com
 zfhg.digitaldesire.com
-zgsdk.zhugeio.com
 zh-log.vietnamplus.vn
 zhihu-web-analytics.zhihu.com
 zhirok.com
@@ -26823,5 +26814,4 @@ ztrck.me
 zwaar.org
 zww.ero-advertising.com
 zz.cqcounter.com
-zzhc.vnet.cn
 zzkwg.comfortykive.xyz
