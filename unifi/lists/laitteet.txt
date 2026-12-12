@@ -412,6 +412,7 @@ appstore-trace-h5sdk.vivo.com.cn
 appstore.cdn.pandora.xiaomi.com
 appstore.pandora.xiaomi.com
 appstore.ptmi.gitv.tv
+apu.samsungelectronics.com
 ar-ad-lgsmartad-com.aws-prd.net
 ar-info-lgsmartad-com.aws-prd.net
 ar-rdx2-lgtvsdp-com.aws-prd.net
@@ -584,6 +585,7 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 c-bingapis-com.dual-a-0034.a-msedge.net
+c-ring.msedge.net
 c.amazon-adsystem.com
 c.ar.msn.com
 c.at.msn.com
@@ -1446,9 +1448,11 @@ ke-rdx2-lgtvsdp-com.aws-prd.net
 kg-ad-lgsmartad-com.aws-prd.net
 kg-info-lgsmartad-com.aws-prd.net
 kg-legacy-analytics.servicebus.windows.net
+kg-rdx2-lgtvsdp-com.aws-prd.net
 kh-ad-lgsmartad-com.aws-prd.net
 kh-info-lgsmartad-com.aws-prd.net
 kh-rdx2-lgtvsdp-com.aws-prd.net
+kpu.samsungelectronics.com
 kr-ad-lgsmartad-com.aws-prd.net
 kr-info-lgsmartad-com.aws-prd.net
 kr-rdx2-lgtvsdp-com.aws-prd.net
@@ -1501,11 +1505,11 @@ lk-ad-lgsmartad-com.aws-prd.net
 lk-info-lgsmartad-com.aws-prd.net
 ln-ring-fallback.msedge.net
 ln-ring.msedge.net
+location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-microsoft-com.b-0005.b-msedge.net
 location-sg.tiktokv.com
-location-ttp2.tiktokv.eu
 location-ttp2.tiktokv.us
 location-ttp2.tiktokw.eu
 location-ttp2.tiktokw.us
@@ -1590,6 +1594,7 @@ log19-applog-useast1a.tiktokv.com
 log19-applog-useast2a.tiktokv.com
 log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
+log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com
 log19-normal-useast2a.tiktokv.com
@@ -1800,7 +1805,6 @@ me.apple-dns.net
 media.pre.pandora.xiaomi.com
 mercury-sdk.snssdk.com
 metok.sys.miui.com
-metric.account-samsung.com
 metric.appex-rf.msn.com
 metrics-dra.dt.dbankcloud.cn
 metrics-dra.dt.dbankcloud.com
@@ -2081,7 +2085,6 @@ pangolin.snssdk.com
 partiality.itunes-apple.com.akadns.net
 partiality.itunes.apple.com
 partiality.itunes.apple.com.edgekey.net
-partnerfraudevents.trafficmanager.net
 pb.bi.gitv.tv
 pc-mon-boot.capcutapi.com
 pc-mon-normal-sg.capcutapi.com
@@ -2153,7 +2156,6 @@ prod-event-relay-weather-api.v.aaplimg.com
 prod-eventhub-analytics.servicebus.windows.net
 prod-iwork-events.v.aaplimg.com
 prod-news-notification-events.v.aaplimg.com
-prod.editor.ads.trafficmanager.net
 production-jobactivity-analytics.servicebus.windows.net
 protect.dev.sec.intl.miui.com
 protect.dev.sec.miui.com
@@ -2580,23 +2582,17 @@ sponsored-ads-eu.jobs.amazon.co.za
 sponsored-ads-euc-1.amazon-adsystem.com
 sponsored-ads-fe.amazon-adsystem.com
 sponsored-ads-na.amazon-adsystem.com
-sponsored-ads.amazon.ae
 sponsored-ads.amazon.ca
 sponsored-ads.amazon.co.jp
 sponsored-ads.amazon.co.uk
-sponsored-ads.amazon.co.za
 sponsored-ads.amazon.com
 sponsored-ads.amazon.com.au
 sponsored-ads.amazon.com.br
 sponsored-ads.amazon.com.mx
-sponsored-ads.amazon.com.tr
-sponsored-ads.amazon.de
-sponsored-ads.amazon.eg
 sponsored-ads.amazon.es
 sponsored-ads.amazon.fr
 sponsored-ads.amazon.in
 sponsored-ads.amazon.it
-sponsored-ads.amazon.sa
 sponsored-ads.amazon.sg
 sq-tungsten-ts-eu.amazon-adsystem.com
 sq-tungsten-ts-fe.amazon-adsystem.com
@@ -2857,6 +2853,7 @@ unagi.amazon.se
 unagi.amazon.sg
 update.avlyun.sec.miui.com
 upgrade.pandora.xiaomi.com
+upu.samsungelectronics.com
 ureca.samsungapps.com
 us-ad-lgsmartad-com.aws-prd.net
 us-info-lgsmartad-com.aws-prd.net
@@ -2965,6 +2962,7 @@ xp-cdn.apple.com
 xp.apple.com
 xp.apple.com.edgekey.net
 xp.v.aaplimg.com
+xpu.samsungelectronics.com
 ye-ad-lgsmartad-com.aws-prd.net
 ye-info-lgsmartad-com.aws-prd.net
 ye-rdx2-lgtvsdp-com.aws-prd.net
