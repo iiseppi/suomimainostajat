@@ -33,8 +33,6 @@ aax-dtb-web-bids-geo.amazon-adsystem.com
 aax-dtb-web-geo-aax.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.com
-aax-dtb-web.amazon-adsystem.amazon.com
-aax-dtb-web.amazon-adsystem.com
 aax-eu-rtb-adx.amazon-adsystem.com
 aax-eu-rtb.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
@@ -412,7 +410,6 @@ appstore-trace-h5sdk.vivo.com.cn
 appstore.cdn.pandora.xiaomi.com
 appstore.pandora.xiaomi.com
 appstore.ptmi.gitv.tv
-apu.samsungelectronics.com
 ar-ad-lgsmartad-com.aws-prd.net
 ar-info-lgsmartad-com.aws-prd.net
 ar-rdx2-lgtvsdp-com.aws-prd.net
@@ -1127,7 +1124,6 @@ g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
-gallery.cdn.pandora.xiaomi.com
 gamebox.sec.intl.miui.com
 gamebox.sec.miui.com
 gateway.bingviz.microsoftapp.net
@@ -1452,7 +1448,6 @@ kg-rdx2-lgtvsdp-com.aws-prd.net
 kh-ad-lgsmartad-com.aws-prd.net
 kh-info-lgsmartad-com.aws-prd.net
 kh-rdx2-lgtvsdp-com.aws-prd.net
-kpu.samsungelectronics.com
 kr-ad-lgsmartad-com.aws-prd.net
 kr-info-lgsmartad-com.aws-prd.net
 kr-rdx2-lgtvsdp-com.aws-prd.net
@@ -2853,7 +2848,6 @@ unagi.amazon.se
 unagi.amazon.sg
 update.avlyun.sec.miui.com
 upgrade.pandora.xiaomi.com
-upu.samsungelectronics.com
 ureca.samsungapps.com
 us-ad-lgsmartad-com.aws-prd.net
 us-info-lgsmartad-com.aws-prd.net
@@ -2962,7 +2956,6 @@ xp-cdn.apple.com
 xp.apple.com
 xp.apple.com.edgekey.net
 xp.v.aaplimg.com
-xpu.samsungelectronics.com
 ye-ad-lgsmartad-com.aws-prd.net
 ye-info-lgsmartad-com.aws-prd.net
 ye-rdx2-lgtvsdp-com.aws-prd.net
