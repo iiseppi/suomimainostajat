@@ -108,6 +108,7 @@ ad-instantpage.us.tiktokv.com
 ad.mi.com
 ad.msn.com
 ad.quickapp.hybrid.xiaomi.com
+ad.tiktok.tv
 ad.tiktokv.com
 ad.tiktokv.eu
 ad.tiktokv.us
@@ -167,6 +168,7 @@ ads.roku.com
 ads.staging.roku.com
 ads.tiktok.com
 ads.tiktok.in
+ads.tiktok.tv
 ads.us.tiktok.com
 ads16-normal-useastred.tiktokw.eu
 adsdk.microsoft.com
@@ -537,7 +539,6 @@ bo-rdx2-lgtvsdp-com.aws-prd.net
 books-analytics-events.apple.com
 bossadmin.pandora.xiaomi.com
 box.pandora.xiaomi.com
-bpu.samsungelectronics.com
 br-ad-lgsmartad-com.aws-prd.net
 br-info-lgsmartad-com.aws-prd.net
 br-miuilog.sms.intl.xiaomi.com
@@ -857,7 +858,6 @@ connect-drru.hispace.dbankcloud.cn
 connect-drru.hispace.dbankcloud.ru
 controller.india.xiaomi.com
 cota-service-sg.allawnos.com
-cpu.samsungelectronics.com
 cr-ad-lgsmartad-com.aws-prd.net
 cr-info-lgsmartad-com.aws-prd.net
 cr-rdx2-lgtvsdp-com.aws-prd.net
