@@ -33,6 +33,8 @@ aax-dtb-web-bids-geo.amazon-adsystem.com
 aax-dtb-web-geo-aax.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.com
+aax-dtb-web.amazon-adsystem.amazon.com
+aax-dtb-web.amazon-adsystem.com
 aax-eu-rtb-adx.amazon-adsystem.com
 aax-eu-rtb.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
@@ -585,6 +587,7 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 c-bingapis-com.dual-a-0034.a-msedge.net
+c-ring-fallback.msedge.net
 c-ring.msedge.net
 c.amazon-adsystem.com
 c.ar.msn.com
@@ -852,12 +855,10 @@ connect-dra.map.dbankcloud.com
 connect-drcn.dbankcloud.cn
 connect-dre.dbankcloud.cn
 connect-dre.map.dbankcloud.com
-connect-drru.dbankcloud.cn
 connect-drru.hispace.dbankcloud.cn
 connect-drru.hispace.dbankcloud.ru
 controller.india.xiaomi.com
 cota-service-sg.allawnos.com
-cpu.samsungelectronics.com
 cr-ad-lgsmartad-com.aws-prd.net
 cr-info-lgsmartad-com.aws-prd.net
 cr-rdx2-lgtvsdp-com.aws-prd.net
@@ -1453,6 +1454,7 @@ kg-rdx2-lgtvsdp-com.aws-prd.net
 kh-ad-lgsmartad-com.aws-prd.net
 kh-info-lgsmartad-com.aws-prd.net
 kh-rdx2-lgtvsdp-com.aws-prd.net
+kpu.samsungelectronics.com
 kr-ad-lgsmartad-com.aws-prd.net
 kr-info-lgsmartad-com.aws-prd.net
 kr-rdx2-lgtvsdp-com.aws-prd.net
@@ -1692,7 +1694,6 @@ marketing.services.apple
 mas-sdk-cn.amazon-adsystem.com
 mas-sdk-eu.amazon-adsystem.com
 mas-sdk.amazon-adsystem.com
-matomo.samsungsdibs.at
 mcs-i18n.tiktok.com
 mcs-ie.tiktokw.eu
 mcs-ie2.tiktokw.eu
@@ -2077,7 +2078,6 @@ pa-ad-lgsmartad-com.aws-prd.net
 pa-info-lgsmartad-com.aws-prd.net
 pa-rdx2-lgtvsdp-com.aws-prd.net
 paa-reporting-advertising.amazon
-package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
 pandora.mi.com
 pangolin.snssdk.com
@@ -2453,7 +2453,6 @@ samsungnorthamerica.sc.omtrdc.net
 samsungott.sora.yoyi.com.cn
 samsungpakistan.api.useinsider.com
 samsungph.api.useinsider.com
-samsungr.com
 samsungrum.beusable.net
 samsungsamcol.api.useinsider.com
 samsungsamcolepp.api.useinsider.com
@@ -2960,6 +2959,7 @@ xp-cdn.apple.com
 xp.apple.com
 xp.apple.com.edgekey.net
 xp.v.aaplimg.com
+xpu.samsungelectronics.com
 ye-ad-lgsmartad-com.aws-prd.net
 ye-info-lgsmartad-com.aws-prd.net
 ye-rdx2-lgtvsdp-com.aws-prd.net
