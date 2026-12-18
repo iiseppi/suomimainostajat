@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T09:02:55Z",
+  "updated": "2026-12-18T08:50:21Z",
   "lists": {
     "windows_spy.txt": {
-      "entries": 433,
+      "entries": 436,
       "source_entries": 1283,
       "removed": {
-        "no_answer": 34,
+        "no_answer": 31,
         "nodata": 30,
         "nxdomain": 683,
         "servfail": 101,
@@ -20,55 +20,55 @@
       }
     },
     "mainokset.txt": {
-      "entries": 27629,
-      "source_entries": 45642,
+      "entries": 26771,
+      "source_entries": 45644,
       "removed": {
-        "no_answer": 2828,
-        "nodata": 1565,
-        "nxdomain": 12550,
-        "servfail": 973,
+        "no_answer": 3689,
+        "nodata": 1576,
+        "nxdomain": 12533,
+        "servfail": 978,
         "sinkhole": 97
       }
     },
     "disconnect.txt": {
-      "entries": 425,
+      "entries": 420,
       "source_entries": 915,
       "removed": {
-        "no_answer": 27,
+        "no_answer": 31,
         "nodata": 45,
-        "nxdomain": 350,
+        "nxdomain": 351,
         "servfail": 67,
         "sinkhole": 1
       }
     },
     "suomi_mainokset.txt": {
-      "entries": 24,
+      "entries": 22,
       "source_entries": 51,
       "removed": {
-        "no_answer": 7,
+        "no_answer": 9,
         "nodata": 2,
         "nxdomain": 18
       }
     },
     "laitteet.txt": {
-      "entries": 2998,
+      "entries": 2997,
       "source_entries": 3402,
       "removed": {
-        "no_answer": 181,
+        "no_answer": 182,
         "nodata": 131,
         "nxdomain": 91,
         "sinkhole": 1
       }
     },
     "host.txt": {
-      "entries": 20908,
-      "source_entries": 56166,
+      "entries": 22008,
+      "source_entries": 57384,
       "removed": {
-        "no_answer": 1864,
-        "nodata": 2672,
-        "nxdomain": 27825,
-        "servfail": 2869,
-        "sinkhole": 28
+        "no_answer": 1939,
+        "nodata": 2768,
+        "nxdomain": 27868,
+        "servfail": 2769,
+        "sinkhole": 32
       }
     },
     "ip.txt": {
