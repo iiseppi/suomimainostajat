@@ -83,7 +83,6 @@ blobs.officehome.msocdn.com
 browser.events.data.microsoft.com
 browser.events.data.msn.com
 browser.pipe.aria.microsoft.com
-c-0001.dc-msedge.net
 c.bing.com
 c.msn.com
 c1.microsoft.com
@@ -326,7 +325,6 @@ redir.metaservices.microsoft.com
 ris.api.iris.microsoft.com
 roaming-eu.officeapps.live.com
 roaming.officeapps.live.com
-romeccs.microsoft.com
 s0.2mdn.net
 s2s.config.skype.com
 search.msn.com

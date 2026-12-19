@@ -62,6 +62,7 @@ ads.thewebfreaks.com
 ads.websiteservices.com
 ads1.canoe.ca
 adsdk.com
+adserver.43plc.com
 adserver.aidameter.com
 adserver.beggarspromo.com
 adservinginternational.com
@@ -154,6 +155,7 @@ creafi.com
 crispads.com
 crispmedia.com
 crispwireless.com
+ctnetwork.hu
 cubics.com
 deanmediagroup.com
 direct-xxx-access.com
