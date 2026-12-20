@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build UniFi Network (11.0.81+) dynamic Network Lists from public blocklists.
 
+With --fortigate-out it also writes the same lists as FortiGate external feeds.
+
 Fetches the sources, puts every entry into exactly one category, drops domains
 that no longer resolve and IPs that do not answer at all, and writes plain
 lists (one entry per line, no comments) that UniFi can load from a URL.
@@ -91,6 +93,12 @@ OUTPUTS = {
     "host": ("host.txt", "domain"),
     "ip": ("ip.txt", "ip"),
 }
+
+# FortiGate matches "name" only as that exact name and "*.name" only as its
+# subdomains. These sources list whole domains, so their FortiGate lists get both
+# lines. A name that is also in another source is kept here too, because the
+# other list blocks only the exact name. Category -> source tag prefix.
+FORTIGATE_WILDCARD = {"laitteet": "hagezi_", "disconnect": "disconnect_ad"}
 
 UNIFI_LIST_LIMIT = 100_000  # community-reported per-list cap
 
@@ -498,12 +506,26 @@ async def check_ips(values):
     return results
 
 
+def fortigate_lists(entries, unifi_lists):
+    """The UniFi lists, with the whole-domain sources as "name" + "*.name" lines.
+
+    Names that do not resolve are kept in those: their subdomains can still be
+    live, sometimes even when the name itself gives NXDOMAIN."""
+    lists = dict(unifi_lists)
+    for cat, source in FORTIGATE_WILDCARD.items():
+        names = sorted(value for (kind, value), tags in entries.items()
+                       if kind == "domain" and any(t.startswith(source) for t in tags))
+        lists[cat] = [line for name in names for line in (name, f"*.{name}")]
+    return lists
+
+
 # --------------------------------------------------------------------------
 # Main
 # --------------------------------------------------------------------------
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default="lists", help="output directory")
+    ap.add_argument("--fortigate-out", help="also write the FortiGate lists to this directory")
     ap.add_argument("--cache", help="reuse/store downloaded sources here")
     ap.add_argument("--qps", type=float, default=600,
                     help="DNS queries per second in total (split between providers)")
@@ -515,7 +537,6 @@ def main():
     args = ap.parse_args()
 
     out = Path(args.out)
-    out.mkdir(parents=True, exist_ok=True)
     if args.cache:
         Path(args.cache).mkdir(parents=True, exist_ok=True)
 
@@ -568,25 +589,34 @@ def main():
         if len(kept) > UNIFI_LIST_LIMIT:
             log(f"WARNING {fname}: {len(kept)} entries exceeds UniFi list cap {UNIFI_LIST_LIMIT}")
 
+    targets = [(out, new_lists)]
+    if args.fortigate_out:
+        targets.append((Path(args.fortigate_out), fortigate_lists(entries, new_lists)))
+
     # Safety: a sudden big shrink usually means a broken source or network.
     problems = []
-    for cat, (fname, _) in OUTPUTS.items():
-        old = out / fname
-        if old.exists():
-            old_n = sum(1 for line in old.read_text().splitlines() if line.strip())
-            new_n = len(new_lists[cat])
-            if old_n >= 50 and new_n < old_n * (1 - args.max_shrink):
-                problems.append(f"{fname}: {old_n} -> {new_n}")
+    for folder, lists in targets:
+        for cat, (fname, _) in OUTPUTS.items():
+            old = folder / fname
+            if old.exists():
+                old_n = sum(1 for line in old.read_text().splitlines() if line.strip())
+                new_n = len(lists[cat])
+                if old_n >= 50 and new_n < old_n * (1 - args.max_shrink):
+                    problems.append(f"{old}: {old_n} -> {new_n}")
     if problems and not args.force:
         raise SystemExit("lists shrank too much, not writing: " + "; ".join(problems))
 
-    for cat, (fname, _) in OUTPUTS.items():
-        body = "\n".join(new_lists[cat])
-        (out / fname).write_text(body + "\n" if body else "", encoding="utf-8")
+    for folder, lists in targets:
+        folder.mkdir(parents=True, exist_ok=True)
+        for cat, (fname, _) in OUTPUTS.items():
+            body = "\n".join(lists[cat])
+            (folder / fname).write_text(body + "\n" if body else "", encoding="utf-8")
     (out / "stats.json").write_text(json.dumps(stats, indent=2, ensure_ascii=False) + "\n")
 
     for fname, s in stats["lists"].items():
         log(f"{fname}: {s['entries']} kept of {s['source_entries']}  removed={s['removed']}")
+    for folder, lists in targets[1:]:
+        log(f"{folder}: " + "  ".join(f"{OUTPUTS[c][0]}={len(v)}" for c, v in lists.items()))
 
 
 if __name__ == "__main__":
