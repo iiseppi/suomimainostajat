@@ -586,7 +586,6 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 c-bingapis-com.dual-a-0034.a-msedge.net
-c-ring-fallback.msedge.net
 c-ring.msedge.net
 c.amazon-adsystem.com
 c.ar.msn.com
@@ -1692,6 +1691,7 @@ marketing.services.apple
 mas-sdk-cn.amazon-adsystem.com
 mas-sdk-eu.amazon-adsystem.com
 mas-sdk.amazon-adsystem.com
+matomo.samsungsdibs.at
 mcs-i18n.tiktok.com
 mcs-ie.tiktokw.eu
 mcs-ie2.tiktokw.eu
@@ -2453,6 +2453,7 @@ samsungnorthamerica.sc.omtrdc.net
 samsungott.sora.yoyi.com.cn
 samsungpakistan.api.useinsider.com
 samsungph.api.useinsider.com
+samsungr.com
 samsungrum.beusable.net
 samsungsamcol.api.useinsider.com
 samsungsamcolepp.api.useinsider.com
