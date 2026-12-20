@@ -3,7 +3,8 @@
 *English version: [below](#suomimainostajat-in-english).*
 
 Estolista suomalaisille mainos- ja seurantapalvelimille. Repossa on myös
-itsestään päivittyvät estolistat UniFi Networkin palomuuriin.
+itsestään päivittyvät estolistat [UniFi Networkin](#unifi-network--listat)
+palomuuriin ja [FortiGateen](#fortigate-listat).
 
 Alkuperäinen lista on [harriko/suomimainostajat](https://github.com/harriko/suomimainostajat).
 
@@ -125,6 +126,32 @@ Huomioitavaa:
 
 Tarkemmat tiedot ovat tiedostossa [`unifi/README.md`](unifi/README.md).
 
+## FortiGate-listat
+
+Samat listat FortiGateen (FortiOS 7.6 ja 8.0) ovat kansiossa
+[`fortigate/lists/`](fortigate/lists). FortiGate hakee ne itse **External Feeds**
+-toiminnolla (7.6.0:ssa Threat Feeds) ja estää domainit DNS-suodattimella. Listat
+päivittyvät samassa yöllisessä ajossa kuin UniFi-listat.
+
+* `laitteet.txt` ja `disconnect.txt` ovat eri versiot kuin UniFissa: niissä on
+  jokaisesta nimestä sekä `domain` että `*.domain`, koska FortiGate ei muuten estä
+  alidomaineja.
+* Muut listat ovat samat kuin UniFissa.
+
+```
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/suomi_mainokset.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/laitteet.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/mainokset.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/disconnect.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/windows_spy.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/windows_spy_ip.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/host.txt
+```
+
+Käyttöönotto, valmiit CLI-komennot ja rajoitukset ovat ohjeessa
+[`fortigate/README.md`](fortigate/README.md). Ohjetta ei ole testattu oikealla
+FortiGatella.
+
 ## Muut tiedostot
 
 | Tiedosto | Sisältö |
@@ -132,7 +159,8 @@ Tarkemmat tiedot ovat tiedostossa [`unifi/README.md`](unifi/README.md).
 | [`list.txt`](list.txt) | Suomalaiset mainos- ja seurantadomainit, yksi per rivi. Tästä syntyy `suomi_mainokset.txt`. |
 | [`hosts`](hosts) | Alkuperäisen projektin tiedosto. Sisältö on sama kuin `list.txt`:ssä. |
 | [`cameleon.txt`](cameleon.txt) | Cameleonin hosts-lista (2018), yksi `mainokset.txt`:n lähteistä. |
-| [`unifi/`](unifi) | UniFi-listojen generaattori ja valmiit listat. |
+| [`unifi/`](unifi) | Listojen generaattori ja valmiit UniFi-listat. |
+| [`fortigate/`](fortigate) | FortiGate-ohje ja valmiit FortiGate-listat. |
 
 `list.txt` käy sellaisenaan myös Pi-holen estolistaksi:
 
@@ -143,7 +171,7 @@ https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/list.txt
 ## Domainin lisääminen
 
 Lisää domain `list.txt`:hen omalle rivilleen, ilman `http://`-alkua ja polkua.
-Kun muutos on masterissa, UniFi-listat rakentuvat uudelleen automaattisesti.
+Kun muutos on masterissa, listat rakentuvat uudelleen automaattisesti.
 
 ## Lähteet
 
@@ -172,7 +200,7 @@ Repo ei kerää tietoja listojen käyttäjistä.
   palvelimia HTTPS:llä, HTTP:llä ja pingillä. Se ei ota yhteyttä käyttäjien
   verkkoihin eikä laitteisiin.
 * README-tiedostoissa ei ole kuvia eikä seurantapikseleitä.
-* Kun UniFi hakee listan, pyyntö menee GitHubille (`raw.githubusercontent.com`).
+* Kun UniFi tai FortiGate hakee listan, pyyntö menee GitHubille (`raw.githubusercontent.com`).
   GitHub näkee verkkosi julkisen IP-osoitteen ja pyynnön ajan kuten minkä tahansa
   web-pyynnön ja käsittelee niitä
   [oman tietosuojaselosteensa](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
@@ -180,14 +208,15 @@ Repo ei kerää tietoja listojen käyttäjistä.
 * Repon ylläpitäjä näkee GitHubin Traffic-tilastoista vain koostelukuja repon
   sivujen katseluista ja kloonauksista. Niistä ei näe, kuka listoja käyttää.
 * Jos et halua, että GitHub näkee verkkosi osoitteen, jaa listat omalta
-  web-palvelimeltasi ja anna UniFille sen osoite.
+  web-palvelimeltasi ja anna UniFille tai FortiGatelle sen osoite.
 
 ---
 
 # suomimainostajat (in English)
 
 A blocklist of Finnish ad and tracking servers. The repository also has
-self-updating blocklists for the UniFi Network firewall.
+self-updating blocklists for the [UniFi Network](#unifi-network-lists) firewall and
+for [FortiGate](#fortigate-lists).
 
 The original list is [harriko/suomimainostajat](https://github.com/harriko/suomimainostajat).
 
@@ -311,6 +340,49 @@ Notes:
 
 More details (in Finnish) are in [`unifi/README.md`](unifi/README.md).
 
+## FortiGate lists
+
+The same lists for FortiGate (FortiOS 7.6 and 8.0) are in
+[`fortigate/lists/`](fortigate/lists). FortiGate fetches them by itself with
+**External Feeds** (Threat Feeds in 7.6.0) and blocks the domains with a DNS filter.
+They are updated in the same nightly run as the UniFi lists.
+
+* `laitteet.txt` and `disconnect.txt` differ from the UniFi versions: they have both
+  `domain` and `*.domain` for every name, because FortiGate does not block
+  subdomains otherwise.
+* The other lists are the same as for UniFi.
+
+```
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/suomi_mainokset.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/laitteet.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/mainokset.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/disconnect.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/windows_spy.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/windows_spy_ip.txt
+https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/fortigate/lists/host.txt
+```
+
+Setup:
+
+1. Add each domain list as a **Domain Name** feed (Security Fabric → External
+   Connectors → Create New), and `windows_spy_ip.txt` as an **IP Address** feed.
+2. Create a DNS filter profile that blocks the lists under **Remote Categories**. In
+   the CLI, `set block-action block` makes blocked names fail right away.
+3. Select the profile in the firewall policy that your DNS queries pass through, or
+   in the FortiGate's own DNS server.
+
+Ready-made CLI commands are in [`fortigate/README.md`](fortigate/README.md) (text in
+Finnish).
+
+* The setup follows Fortinet's documentation. It has not been tested on a real
+  FortiGate.
+* According to Fortinet, the category-based DNS filter needs a FortiGuard Web Filter
+  license.
+* `disconnect.txt` blocks whole domains, including some ordinary sites such as
+  phonearena.com and clickhouse.com. Allow the ones you need in the profile's Domain
+  Filter.
+* `windows_spy.txt` also blocks Windows Update.
+
 ## Other files
 
 | File | Contents |
@@ -318,7 +390,8 @@ More details (in Finnish) are in [`unifi/README.md`](unifi/README.md).
 | [`list.txt`](list.txt) | Finnish ad and tracking domains, one per line. `suomi_mainokset.txt` is built from it. |
 | [`hosts`](hosts) | The original project's file. Same content as `list.txt`. |
 | [`cameleon.txt`](cameleon.txt) | Cameleon's hosts list (2018), one of the sources of `mainokset.txt`. |
-| [`unifi/`](unifi) | The generator for the UniFi lists, and the built lists. |
+| [`unifi/`](unifi) | The list generator, and the built UniFi lists. |
+| [`fortigate/`](fortigate) | The FortiGate guide (in Finnish) and the built FortiGate lists. |
 
 `list.txt` also works as is as a Pi-hole blocklist:
 
@@ -329,7 +402,7 @@ https://raw.githubusercontent.com/iiseppi/suomimainostajat/master/list.txt
 ## Adding a domain
 
 Add the domain to `list.txt` on its own line, without `http://` or a path. Once
-the change is on master, the UniFi lists are rebuilt automatically.
+the change is on master, the lists are rebuilt automatically.
 
 ## Sources
 
@@ -358,7 +431,7 @@ This repository collects no data about the people who use the lists.
   servers over HTTPS, HTTP and ping. It never connects to users' networks or
   devices.
 * The README files contain no images or tracking pixels.
-* When UniFi fetches a list, the request goes to GitHub
+* When UniFi or FortiGate fetches a list, the request goes to GitHub
   (`raw.githubusercontent.com`). Like any web request, GitHub sees your
   network's public IP address and the time of the request, and handles them
   under its
@@ -366,4 +439,4 @@ This repository collects no data about the people who use the lists.
 * GitHub's Traffic statistics show the repository maintainer only aggregate
   counts of page views and clones. They do not show who uses the lists.
 * If you don't want GitHub to see your network's address, serve the lists from
-  your own web server and give UniFi that URL.
+  your own web server and give UniFi or FortiGate that URL.

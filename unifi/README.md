@@ -5,7 +5,8 @@ dynaamisiksi **Network Lists** -listoiksi.
 
 GitHub Actions ajaa `unifi/build_lists.py`:n joka yö ja aina kun `list.txt`, `cameleon.txt` tai skripti muuttuu. Skripti hakee lähdelistat, jakaa
 jokaisen merkinnän yhteen kategoriaan ja poistaa merkinnät, jotka eivät vastaa
-lainkaan. Muutokset tallentuvat `unifi/lists/`-kansioon.
+lainkaan. Muutokset tallentuvat `unifi/lists/`-kansioon. Sama ajo tekee myös
+[FortiGate-listat](../fortigate/README.md).
 
 ## Listat
 

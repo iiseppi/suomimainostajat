@@ -16,11 +16,15 @@ tiedostot ovat lähteiden omia lisenssitekstejä sellaisinaan.
 | `unifi/lists/suomi_mainokset.txt` | `list.txt` ja muiden mainoslähteiden `.fi`-domainit | kuten `mainokset.txt` |
 | `unifi/lists/ip.txt` | (tyhjä) | – |
 
+Kansion `fortigate/lists/` samannimisillä listoilla on samat lähteet ja lisenssit.
+
 GPL-3.0 ei salli lisärajoituksia, kuten ei-kaupallisen käytön ehtoa, joten
 GPL-3.0-dataa ei sekoiteta samaan listaan CC BY-NC-SA 4.0 -datan kanssa. HaGeZin
 domainit ovat vain `laitteet.txt`:ssä. Domainit, jotka ovat vain Disconnectin
 listalla, ovat vain `disconnect.txt`:ssä. Jos domain on myös jossain muussa
-lähteessä, se on sen lähteen mukaisella listalla.
+lähteessä, se on sen lähteen mukaisella listalla. FortiGaten `laitteet.txt` ja
+`disconnect.txt` sisältävät lisäksi lähteensä kaikki domainit, myös ne, jotka ovat
+myös toisella listalla. Niissäkään ei ole muiden lähteiden dataa.
 
 ## Lähteet
 
