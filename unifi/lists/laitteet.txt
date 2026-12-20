@@ -414,7 +414,6 @@ appstore-trace-h5sdk.vivo.com.cn
 appstore.cdn.pandora.xiaomi.com
 appstore.pandora.xiaomi.com
 appstore.ptmi.gitv.tv
-apu.samsungelectronics.com
 ar-ad-lgsmartad-com.aws-prd.net
 ar-info-lgsmartad-com.aws-prd.net
 ar-rdx2-lgtvsdp-com.aws-prd.net
@@ -587,6 +586,7 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 c-bingapis-com.dual-a-0034.a-msedge.net
+c-ring-fallback.msedge.net
 c-ring.msedge.net
 c.amazon-adsystem.com
 c.ar.msn.com
@@ -1129,6 +1129,7 @@ g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
+gallery.cdn.pandora.xiaomi.com
 gamebox.sec.intl.miui.com
 gamebox.sec.miui.com
 gateway.bingviz.microsoftapp.net
@@ -1691,7 +1692,6 @@ marketing.services.apple
 mas-sdk-cn.amazon-adsystem.com
 mas-sdk-eu.amazon-adsystem.com
 mas-sdk.amazon-adsystem.com
-matomo.samsungsdibs.at
 mcs-i18n.tiktok.com
 mcs-ie.tiktokw.eu
 mcs-ie2.tiktokw.eu
@@ -2453,7 +2453,6 @@ samsungnorthamerica.sc.omtrdc.net
 samsungott.sora.yoyi.com.cn
 samsungpakistan.api.useinsider.com
 samsungph.api.useinsider.com
-samsungr.com
 samsungrum.beusable.net
 samsungsamcol.api.useinsider.com
 samsungsamcolepp.api.useinsider.com
