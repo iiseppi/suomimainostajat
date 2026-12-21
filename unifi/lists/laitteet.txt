@@ -357,7 +357,6 @@ api-cn.cdo.heytapmobi.com
 api-gl.cdo.heytapmobi.com
 api-id.game.heytapmobi.com
 api-id.game.heytapmobile.com
-api-id.play.heytapmobile.com
 api-id.theme.heytapmobi.com
 api-id.theme.heytapmobile.com
 api-rec.stellar.intl.miui.com
@@ -2080,7 +2079,6 @@ paa-reporting-advertising.amazon
 package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
 pandora.mi.com
-pangolin.snssdk.com
 partiality.itunes-apple.com.akadns.net
 partiality.itunes.apple.com
 partiality.itunes.apple.com.edgekey.net
