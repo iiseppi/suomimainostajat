@@ -858,6 +858,7 @@ connect-drru.hispace.dbankcloud.cn
 connect-drru.hispace.dbankcloud.ru
 controller.india.xiaomi.com
 cota-service-sg.allawnos.com
+cpu.samsungelectronics.com
 cr-ad-lgsmartad-com.aws-prd.net
 cr-info-lgsmartad-com.aws-prd.net
 cr-rdx2-lgtvsdp-com.aws-prd.net
@@ -1534,7 +1535,6 @@ location.us.tiktokv.com
 location16-normal-useastred.tiktokw.eu
 locationv16-normal-useastred.tiktokv.eu
 lockcard-service-in.allawnos.com
-log-abroad.avlyun.sec.miui.com
 log-boot.capcutapi.com
 log-dr.tiktokv.com
 log-dr.tiktokv.eu
@@ -1658,7 +1658,6 @@ logservice.hicloud.com
 logservice1.dbankcloud.com
 logservice1.hicloud.com
 logtrace.snssdk.com
-logupdate.avlyun.sec.miui.com
 lp.americas.business.samsung.com
 lp.apac.business.samsung.com
 lp.mkt-email.samsungsds.com
@@ -2079,7 +2078,6 @@ pa-ad-lgsmartad-com.aws-prd.net
 pa-info-lgsmartad-com.aws-prd.net
 pa-rdx2-lgtvsdp-com.aws-prd.net
 paa-reporting-advertising.amazon
-package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
 pandora.mi.com
 pangolin.snssdk.com

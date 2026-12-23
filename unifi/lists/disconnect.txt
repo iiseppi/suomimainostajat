@@ -141,6 +141,7 @@ click2paid.com
 clickhouse.com
 clickthruserver.com
 clicmanager.fr
+cluster.adultworld.com
 cmpstar.com
 comboapp.com
 comclick.com
@@ -153,6 +154,7 @@ creafi.com
 crispads.com
 crispmedia.com
 crispwireless.com
+ctnetwork.hu
 cubics.com
 deanmediagroup.com
 direct-xxx-access.com
@@ -185,7 +187,6 @@ freemyapps.com
 gamehouse.com
 gamesitestop100.com
 gayadnetwork.com
-globaltakeoff.net
 globaltrack.com
 globe7.com
 globus-inter.com
@@ -267,6 +268,7 @@ mobilda.com
 mobileactive.com
 mobilestorm.com
 mobiletheory.com
+mobixell.com
 mobstac.com
 mocean.mobi
 moceanmobile.com
