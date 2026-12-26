@@ -1128,8 +1128,6 @@ assoc-msdk-us.amazon-adsystem.com
 *.assoc-msdk-us.amazon-adsystem.com
 at-ad-lgsmartad-com.aws-prd.net
 *.at-ad-lgsmartad-com.aws-prd.net
-at-beta.amazon-adsystem.com
-*.at-beta.amazon-adsystem.com
 at-gamma-us-east.amazon-adsystem.com
 *.at-gamma-us-east.amazon-adsystem.com
 at-info-lgsmartad-com.aws-prd.net
@@ -4106,8 +4104,6 @@ measure.office.net.edgesuite.net
 *.measure.office.net.edgesuite.net
 measure.office.net.homeonair.net
 *.measure.office.net.homeonair.net
-measure.office.net.intern.schreinereistumpf.de
-*.measure.office.net.intern.schreinereistumpf.de
 measure.office.net.wifi.microdoc.com
 *.measure.office.net.wifi.microdoc.com
 media.pre.pandora.xiaomi.com
@@ -4552,8 +4548,6 @@ o.xbox.com
 *.o.xbox.com
 o2o.api.xiaomi.com
 *.o2o.api.xiaomi.com
-o365diagtelemetry.trafficmanager.net
-*.o365diagtelemetry.trafficmanager.net
 obus-cn.dc.heytapmobi.com
 *.obus-cn.dc.heytapmobi.com
 obus-conf-cn.heytapmobi.com
@@ -4714,8 +4708,6 @@ oversea-nebula-in.heytapmobi.com
 *.oversea-nebula-in.heytapmobi.com
 oversea-nebula-sg.heytapmobi.com
 *.oversea-nebula-sg.heytapmobi.com
-p.sec.miui.com
-*.p.sec.miui.com
 p.www.xiaomi.com
 *.p.www.xiaomi.com
 p16-ad.byteoversea.com
@@ -5246,8 +5238,6 @@ rtlog16-normal-useast8.us.tiktokv.com
 *.rtlog16-normal-useast8.us.tiktokv.com
 rtlog16-normal-useastred.tiktokv.eu
 *.rtlog16-normal-useastred.tiktokv.eu
-rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
-*.rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 rtlog16-normal-zr-alisg.tiktokv.com
 *.rtlog16-normal-zr-alisg.tiktokv.com
 rtlog16-normal-zr-useast1a.tiktokv.com
