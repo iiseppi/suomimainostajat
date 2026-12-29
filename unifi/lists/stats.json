@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:24:24Z",
+  "updated": "2026-12-29T10:07:16Z",
   "lists": {
     "windows_spy.txt": {
       "entries": 434,
@@ -20,55 +20,55 @@
       }
     },
     "mainokset.txt": {
-      "entries": 26744,
+      "entries": 27858,
       "source_entries": 45644,
       "removed": {
-        "no_answer": 3699,
-        "nodata": 1558,
-        "nxdomain": 12559,
-        "servfail": 988,
+        "no_answer": 2586,
+        "nodata": 1560,
+        "nxdomain": 12558,
+        "servfail": 986,
         "sinkhole": 96
       }
     },
     "disconnect.txt": {
-      "entries": 417,
+      "entries": 431,
       "source_entries": 915,
       "removed": {
-        "no_answer": 33,
-        "nodata": 44,
-        "nxdomain": 353,
+        "no_answer": 19,
+        "nodata": 43,
+        "nxdomain": 354,
         "servfail": 67,
         "sinkhole": 1
       }
     },
     "suomi_mainokset.txt": {
-      "entries": 22,
+      "entries": 24,
       "source_entries": 51,
       "removed": {
-        "no_answer": 9,
+        "no_answer": 7,
         "nodata": 2,
         "nxdomain": 18
       }
     },
     "laitteet.txt": {
-      "entries": 2997,
-      "source_entries": 3395,
+      "entries": 3010,
+      "source_entries": 3404,
       "removed": {
-        "no_answer": 178,
+        "no_answer": 176,
         "nodata": 130,
-        "nxdomain": 89,
+        "nxdomain": 87,
         "sinkhole": 1
       }
     },
     "host.txt": {
-      "entries": 18905,
-      "source_entries": 51458,
+      "entries": 19401,
+      "source_entries": 50933,
       "removed": {
-        "no_answer": 1612,
-        "nodata": 2689,
-        "nxdomain": 24776,
-        "servfail": 3445,
-        "sinkhole": 31
+        "no_answer": 982,
+        "nodata": 2837,
+        "nxdomain": 24225,
+        "servfail": 3459,
+        "sinkhole": 29
       }
     },
     "ip.txt": {

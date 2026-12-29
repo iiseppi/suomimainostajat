@@ -24,7 +24,6 @@ ad.playground.ru
 ad.top50.to
 ad.twitchguru.com
 ad2.linxcz.cz
-adbanner.ro
 adblockanalytics.com
 adboost.net
 adbunker.com
@@ -71,6 +70,7 @@ adsmarket.com
 adsmobi.com
 adsstat.com
 adsupplyads.com
+adtiger.de
 adtoll.com
 adtrading.de
 adultmoda.com
@@ -104,6 +104,7 @@ banner.webmersion.com
 bannercommunity.de
 bannerflow.com
 bannerhost.com
+bannerlandia.com.ar
 bannermarkt.nl
 banners.apnuk.com
 bannertesting.com
@@ -116,6 +117,7 @@ bitads.net
 blast4traffic.com
 blogrush.com
 blutrumpet.com
+boom.ro
 branovate.com
 brickandmobile.com
 british-banners.com
@@ -125,6 +127,7 @@ buzzonclick.com
 bvalphaserver.com
 callfire.com
 callloop.com
+cashlayer.com
 casinotreasure.com
 cbmall.com
 cbx.net
@@ -154,6 +157,7 @@ creafi.com
 crispads.com
 crispmedia.com
 crispwireless.com
+ctnetwork.hu
 cubics.com
 deanmediagroup.com
 direct-xxx-access.com
@@ -197,6 +201,7 @@ gtsmobi.com
 guppymedia.com
 heias.com
 heywire.com
+hidden.gogoceleb.com
 hit.bg
 hitcents.com
 hitexchange.net
@@ -229,9 +234,11 @@ its-that-easy.com
 ivypixel.com
 jatxt.com
 julysystems.com
+keymedia.hu
 keynotedeviceanywhere.com
 leadaffiliates.com
 leadbolt.com
+leadingedgecash.com
 lean.com
 legolas-media.com
 lifestreetmedia.com
@@ -250,6 +257,7 @@ media-servers.net
 mediaarmor.com
 mediabrix.com
 mediashakers.com
+megago.com
 meltdsp.com
 metanetwork.net
 metaresolver.com
@@ -264,6 +272,7 @@ mobday.com
 mobgold.com
 mobhero.com
 mobilda.com
+mobile-ent.biz
 mobileactive.com
 mobilestorm.com
 mobiletheory.com
@@ -337,6 +346,7 @@ rtbidder.net
 sageanalyst.net
 scientiamobile.com
 searchfeast.com
+senddroid.com
 sensenetworks.com
 service1.adten.de
 sessionm.com
@@ -344,6 +354,7 @@ sexadvertentiesite.nl
 sexystat.com
 sezwho.com
 sharepointads.com
+siccash.com
 signalhq.com
 simpletexting.com
 sitemerkezi.net
@@ -362,6 +373,7 @@ takru.com
 tapgen.com
 tapsense.com
 tatango.com
+thebugs.ws
 therichkids.com
 thinknear.com
 todacell.com
@@ -396,10 +408,12 @@ valuesponsor.com
 velti.com
 veruta.com
 viewpoint.com
+warlog.ru
 warp.ly
 wda.com
 webmasterplan.com
 webmasterplan.de
+webstats4u.com
 whispa.com
 wmirk.ru
 wtlive.com

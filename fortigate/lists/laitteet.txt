@@ -708,6 +708,8 @@ am-ad-lgsmartad-com.aws-prd.net
 *.am-ad-lgsmartad-com.aws-prd.net
 am-rdx2-lgtvsdp-com.aws-prd.net
 *.am-rdx2-lgtvsdp-com.aws-prd.net
+ams-howl.api.intl.miui.com
+*.ams-howl.api.intl.miui.com
 analytics-api.samsunghealthcn.com
 *.analytics-api.samsunghealthcn.com
 analytics-attribution-va.tiktok.com
@@ -884,6 +886,8 @@ api-id.theme.heytapmobi.com
 *.api-id.theme.heytapmobi.com
 api-id.theme.heytapmobile.com
 *.api-id.theme.heytapmobile.com
+api-partners.kindred.co
+*.api-partners.kindred.co
 api-rec.stellar.intl.miui.com
 *.api-rec.stellar.intl.miui.com
 api.accelerator.intl.miui.com
@@ -934,6 +938,8 @@ api.miui.security.xiaomi.com
 *.api.miui.security.xiaomi.com
 api.muc.intl.miui.com
 *.api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
+*.api.newsfeed.intl.miui.com
 api.runestone.samsung.com
 *.api.runestone.samsung.com
 api.sec.miui.com
@@ -2400,6 +2406,8 @@ events.data.trafficmanager.net
 *.events.data.trafficmanager.net
 events.miui.com
 *.events.miui.com
+events.viuing.io
+*.events.viuing.io
 eventservice.trafficmanager.net
 *.eventservice.trafficmanager.net
 ex-adreq-asia.vivoglobal.com
@@ -3144,6 +3152,8 @@ in.tv.global.mi.com
 *.in.tv.global.mi.com
 inc-visio-telemetry.officeapps.live.com
 *.inc-visio-telemetry.officeapps.live.com
+ind-howl.api.intl.miui.com
+*.ind-howl.api.intl.miui.com
 india.miui.com
 *.india.miui.com
 inf.miui.com
@@ -3300,6 +3310,10 @@ k-ring-fallback.msedge.net
 *.k-ring-fallback.msedge.net
 k-ring.msedge.net
 *.k-ring.msedge.net
+kaikai-now.eu.cosmose.co
+*.kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
+*.kaikai-now.sg.cosmose.co
 ke-ad-lgsmartad-com.aws-prd.net
 *.ke-ad-lgsmartad-com.aws-prd.net
 ke-info-lgsmartad-com.aws-prd.net
@@ -3554,6 +3568,8 @@ log.byteoversea.com
 *.log.byteoversea.com
 log.capcutapi.us
 *.log.capcutapi.us
+log.lscreenc.com
+*.log.lscreenc.com
 log.snssdk.com
 *.log.snssdk.com
 log.tiktokv.com
@@ -4206,10 +4222,6 @@ mistat.xiaomi.com.download.ks-cdn.com
 *.mistat.xiaomi.com.download.ks-cdn.com
 mistat.xiaomi.com.mgslb.com
 *.mistat.xiaomi.com.mgslb.com
-miui-l7-data-other-c3.pt.miui.com
-*.miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
-*.miui-l7-data-other.pt.miui.com
 miui.net
 *.miui.net
 mk-ad-lgsmartad-com.aws-prd.net
@@ -4338,6 +4350,8 @@ monbk.tiktokv.com
 *.monbk.tiktokv.com
 monitor.pt.ai.xiaomi.com
 *.monitor.pt.ai.xiaomi.com
+mos-howl.api.intl.miui.com
+*.mos-howl.api.intl.miui.com
 mqs-log.miui.com
 *.mqs-log.miui.com
 mr-ad-lgsmartad-com.aws-prd.net
@@ -5798,6 +5812,8 @@ sgee-mcs.byteoversea.com
 *.sgee-mcs.byteoversea.com
 sgp-api.xmpush.global.xiaomi.com
 *.sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
+*.sgp-howl.api.intl.miui.com
 sgtus1-excel-telemetry-vip.officeapps.live.com
 *.sgtus1-excel-telemetry-vip.officeapps.live.com
 sgtus1-powerpoint-telemetry-vip.officeapps.live.com
@@ -6010,6 +6026,8 @@ storedl4f.nearme.com.cn
 *.storedl4f.nearme.com.cn
 storedl5f.nearme.com.cn
 *.storedl5f.nearme.com.cn
+stream.feedcoopapi.com
+*.stream.feedcoopapi.com
 stream.snssdk.com
 *.stream.snssdk.com
 stsdk.vivoglobal.com
