@@ -17,10 +17,8 @@ acsseo.com
 ad-center.com
 ad-tech.com
 ad.980x.com
-ad.f1cd.ru
 ad.mgd.de
 ad.onad.eu
-ad.playground.ru
 ad.top50.to
 ad.twitchguru.com
 ad2.linxcz.cz
@@ -63,6 +61,7 @@ adsdk.com
 adserver.43plc.com
 adserver.aidameter.com
 adserver.beggarspromo.com
+adserver1.mokono.com
 adservinginternational.com
 adshost1.com
 adskape.ru
@@ -413,9 +412,7 @@ warp.ly
 wda.com
 webmasterplan.com
 webmasterplan.de
-webstats4u.com
 whispa.com
-wmirk.ru
 wtlive.com
 www.banner-link.com.br
 xclicks.net

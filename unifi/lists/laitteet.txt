@@ -33,8 +33,6 @@ aax-dtb-web-bids-geo.amazon-adsystem.com
 aax-dtb-web-geo-aax.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.amazon.com
 aax-dtb-web-geo.amazon-adsystem.com
-aax-dtb-web.amazon-adsystem.amazon.com
-aax-dtb-web.amazon-adsystem.com
 aax-eu-rtb-adx.amazon-adsystem.com
 aax-eu-rtb.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
@@ -135,7 +133,6 @@ ads-dra.platform.hihonorcloud.com
 ads-drcn.platform.hihonorcloud.com
 ads-dre.platform.hihonorcloud.com
 ads-drru.cloud.huawei.ru
-ads-drru.platform.hihonorcloud.com
 ads-frontier.tiktok.com
 ads-ie.tiktokw.eu
 ads-marketing-vivofs.vivo.com.cn
@@ -262,7 +259,6 @@ ag-ad-lgsmartad-com.aws-prd.net
 ag-rdx2-lgtvsdp-com.aws-prd.net
 agps-location-livenet.trafficmanager.net
 ai-rdx2-lgtvsdp-com.aws-prd.net
-akcjasamsung.e-kei.pl
 al-ad-lgsmartad-com.aws-prd.net
 al-info-lgsmartad-com.aws-prd.net
 al-rdx2-lgtvsdp-com.aws-prd.net
@@ -416,6 +412,7 @@ appstore-trace-h5sdk.vivo.com.cn
 appstore.cdn.pandora.xiaomi.com
 appstore.pandora.xiaomi.com
 appstore.ptmi.gitv.tv
+apu.samsungelectronics.com
 ar-ad-lgsmartad-com.aws-prd.net
 ar-info-lgsmartad-com.aws-prd.net
 ar-rdx2-lgtvsdp-com.aws-prd.net
@@ -541,7 +538,6 @@ bo-rdx2-lgtvsdp-com.aws-prd.net
 books-analytics-events.apple.com
 bossadmin.pandora.xiaomi.com
 box.pandora.xiaomi.com
-bpu.samsungelectronics.com
 br-ad-lgsmartad-com.aws-prd.net
 br-info-lgsmartad-com.aws-prd.net
 br-miuilog.sms.intl.xiaomi.com
@@ -1134,7 +1130,6 @@ g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
-gallery.cdn.pandora.xiaomi.com
 gamebox.sec.intl.miui.com
 gamebox.sec.miui.com
 gateway.bingviz.microsoftapp.net
@@ -1555,7 +1550,6 @@ log-dr16-normal-useastred.tiktokv.eu
 log-dra.platform.hihonorcloud.com
 log-drcn.platform.hihonorcloud.com
 log-dre.platform.hihonorcloud.com
-log-drru.platform.hihonorcloud.com
 log-eap-in.coloros.com
 log-eap-sg.coloros.com
 log-eap.coloros.com
@@ -1701,7 +1695,6 @@ marketing.services.apple
 mas-sdk-cn.amazon-adsystem.com
 mas-sdk-eu.amazon-adsystem.com
 mas-sdk.amazon-adsystem.com
-matomo.samsungsdibs.at
 mcs-i18n.tiktok.com
 mcs-ie.tiktokw.eu
 mcs-ie2.tiktokw.eu
@@ -2330,7 +2323,6 @@ rtlog58-normal-useast2a.tiktokv.com
 rtlog58-normal-ycru.tiktokv.com
 rtlog58-normal.tiktokv.com
 rtmpott.pandora.xiaomi.com
-ru-ad-lgsmartad-com.aws-prd.net
 ru-album-api.vivoglobal.com
 ru-analyzer-appstore.vivoglobal.com
 ru-api-stsdk.vivoglobal.com
@@ -2351,7 +2343,6 @@ ru-ctdbprt-stsdk.vivoglobal.com
 ru-err-up.vivoglobal.com
 ru-exstsdk.vivoglobal.com
 ru-feedback.xmpush.global.xiaomi.com
-ru-info-lgsmartad-com.aws-prd.net
 ru-miuilog.sms.intl.xiaomi.com
 ru-monitor-stsdk.vivoglobal.com
 ru-nrt-stsdk.vivoglobal.com
@@ -2405,7 +2396,6 @@ sa.tv.global.mi.com
 sa.windows.com
 sam.msn.com
 samples.voice.cti.roku.com
-samsung-akcja.e-kei.pl
 samsung-benelux.demdex.net
 samsung-com.112.2o7.net
 samsung-france.demdex.net
@@ -2780,7 +2770,6 @@ tracker.flightview.com.trafficmanager.net
 trackercollect.ddxq.mobi
 trackerfeed.ddxq.mobi
 tracking-adnet.vivo.com.cn
-tracking-data-drru.platform.hihonorcloud.com
 tracking-data.platform.hihonorcloud.com
 tracking.americas.business.samsung.com
 tracking.apac.business.samsung.com
