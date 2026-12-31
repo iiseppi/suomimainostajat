@@ -17,8 +17,10 @@ acsseo.com
 ad-center.com
 ad-tech.com
 ad.980x.com
+ad.f1cd.ru
 ad.mgd.de
 ad.onad.eu
+ad.playground.ru
 ad.top50.to
 ad.twitchguru.com
 ad2.linxcz.cz
@@ -103,12 +105,12 @@ banner.webmersion.com
 bannercommunity.de
 bannerflow.com
 bannerhost.com
-bannerlandia.com.ar
 bannermarkt.nl
 banners.apnuk.com
 bannertesting.com
 bcfads.com
 bcmediagroup.com
+berp.com
 best-top.ro
 bhclicks.com
 bimlocal.com
@@ -116,7 +118,6 @@ bitads.net
 blast4traffic.com
 blogrush.com
 blutrumpet.com
-boom.ro
 branovate.com
 brickandmobile.com
 british-banners.com
@@ -126,12 +127,10 @@ buzzonclick.com
 bvalphaserver.com
 callfire.com
 callloop.com
-cashlayer.com
 casinotreasure.com
 cbmall.com
 cbx.net
 checkm8.com
-chestionar.ro
 chitika.com
 cibleclick.com
 citygrid.com
@@ -146,7 +145,6 @@ cluster.adultworld.com
 cmpstar.com
 comboapp.com
 comclick.com
-contaxe.de
 cpmaffiliation.com
 cpxadroit.com
 crakmedia.com
@@ -200,7 +198,6 @@ gtsmobi.com
 guppymedia.com
 heias.com
 heywire.com
-hidden.gogoceleb.com
 hit.bg
 hitcents.com
 hitexchange.net
@@ -227,6 +224,7 @@ inspectorclick.com
 interactive-assets.s3.amazonaws.com
 interstat.hu
 inuvi.com
+ip.ro
 ipro.com
 itfarm.com
 its-that-easy.com
@@ -256,7 +254,6 @@ media-servers.net
 mediaarmor.com
 mediabrix.com
 mediashakers.com
-megago.com
 meltdsp.com
 metanetwork.net
 metaresolver.com
@@ -288,7 +285,6 @@ moversa.com
 mypagerank.ru
 myscreen.com
 namimedia.com
-netcommunities.com
 newbie.com
 newtopsites.com
 nuggad.net
@@ -345,7 +341,6 @@ rtbidder.net
 sageanalyst.net
 scientiamobile.com
 searchfeast.com
-senddroid.com
 sensenetworks.com
 service1.adten.de
 sessionm.com
@@ -353,7 +348,6 @@ sexadvertentiesite.nl
 sexystat.com
 sezwho.com
 sharepointads.com
-siccash.com
 signalhq.com
 simpletexting.com
 sitemerkezi.net
@@ -372,7 +366,6 @@ takru.com
 tapgen.com
 tapsense.com
 tatango.com
-thebugs.ws
 therichkids.com
 thinknear.com
 todacell.com
@@ -412,7 +405,9 @@ warp.ly
 wda.com
 webmasterplan.com
 webmasterplan.de
+webstats4u.com
 whispa.com
+wmirk.ru
 wtlive.com
 www.banner-link.com.br
 xclicks.net
