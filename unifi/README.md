@@ -46,6 +46,9 @@ tiedostossa `unifi/lists/stats.json`.
   (Azure estää ICMP:n), joten siellä ratkaisevat HTTPS ja HTTP.
 * Jos jokin lista kutistuisi yhdellä ajolla yli 25 %, ajo keskeytyy eikä mitään
   tallenneta. Tämä suojaa rikkinäiseltä lähteeltä tai verkkovialta.
+* Ajo keskeytyy myös, jos lähdelistaa ei saada. Poikkeus on HaGeZi: sen listoilla
+  on kolme osoitetta (GitLab, Codeberg, GitHub), ja jos mikään ei vastaa, käytetään
+  edellisen ajon nimiä. Silloin ajon sivulla Actionsissa näkyy varoitus.
 
 ## Käyttö UniFissa
 

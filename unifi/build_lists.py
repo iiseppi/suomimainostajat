@@ -50,10 +50,17 @@ SOURCES = [
 # operating systems. They go to their own list (laitteet.txt), so device tracking
 # can be blocked separately from ads. The "-onlydomains" files are plain names;
 # the other files use "*.domain" wildcards, which UniFi cannot resolve.
-HAGEZI = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard"
+# The GitHub account has disappeared without warning (August and December 2026),
+# so HaGeZi's own mirrors come first. All of them publish the same files.
+HAGEZI_MIRRORS = [
+    "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/wildcard",
+    "https://codeberg.org/hagezi/mirror2/raw/branch/main/dns-blocklists/wildcard",
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard",
+]
 HAGEZI_NATIVE = ["lgwebos", "samsung", "amazon", "roku", "apple", "xiaomi", "huawei",
                  "oppo-realme", "vivo", "tiktok", "winoffice"]
-SOURCES += [(f"hagezi_{n}", "plain", f"{HAGEZI}/native.{n}-onlydomains.txt") for n in HAGEZI_NATIVE]
+SOURCES += [(f"hagezi_{n}", "plain", [f"{m}/native.{n}-onlydomains.txt" for m in HAGEZI_MIRRORS])
+            for n in HAGEZI_NATIVE]
 
 # StevenBlack sections ("# Start <name>") that are about ads and tracking.
 # Everything else in StevenBlack (malware, scam, spam, dead...) goes to "host",
@@ -119,9 +126,13 @@ def log(*args):
 # them are used right away instead of after raw.githubusercontent.com caching.
 LOCAL_FILES = {"cameleon": "cameleon.txt", "suomi_list": "list.txt"}
 REPO_ROOT = Path(__file__).resolve().parent.parent
+# Every HaGeZi name of the previous run, also the ones that did not resolve. Used
+# when no mirror answers, so that the other lists still get updated.
+PREVIOUS_HAGEZI = REPO_ROOT / "fortigate" / "lists" / "laitteet.txt"
 
 
-def fetch(url, cache_dir, name):
+def fetch(urls, cache_dir, name):
+    """Return the text of the first URL that answers, or None if none does."""
     local = LOCAL_FILES.get(name)
     if local and (REPO_ROOT / local).is_file():
         return (REPO_ROOT / local).read_text(encoding="utf-8", errors="replace")
@@ -129,18 +140,32 @@ def fetch(url, cache_dir, name):
         cached = Path(cache_dir) / f"{name}.txt"
         if cached.exists():
             return cached.read_text(encoding="utf-8", errors="replace")
-    req = urllib.request.Request(url, headers={"User-Agent": "unifi-listat/1.0"})
+    timeout = 60 if len(urls) == 1 else 20  # do not wait long when there is a fallback
     for attempt in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                text = resp.read().decode("utf-8", errors="replace")
+        if attempt:
+            time.sleep(5)
+        for url in urls:
+            req = urllib.request.Request(url, headers={"User-Agent": "unifi-listat/1.0"})
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    text = resp.read().decode("utf-8", errors="replace")
+                if text.lstrip().startswith("<"):
+                    raise OSError("got a web page instead of a list")
+            except OSError as exc:
+                log(f"fetch {name} failed ({exc}), attempt {attempt + 1}/3: {url}")
+                continue
             if cache_dir:
                 (Path(cache_dir) / f"{name}.txt").write_text(text, encoding="utf-8")
             return text
-        except OSError as exc:
-            log(f"fetch {name} failed ({exc}), attempt {attempt + 1}/3")
-            time.sleep(5)
-    raise SystemExit(f"could not fetch {name}: {url}")
+    return None
+
+
+def previous_hagezi():
+    """Names of the last published HaGeZi list as text, without the "*." lines."""
+    if not PREVIOUS_HAGEZI.is_file():
+        return ""
+    lines = PREVIOUS_HAGEZI.read_text(encoding="utf-8").splitlines()
+    return "\n".join(line for line in lines if not line.startswith("*."))
 
 
 def normalize(token):
@@ -542,10 +567,25 @@ def main():
 
     entries = defaultdict(set)
     dropped = defaultdict(list)
+    missing = []
     for name, kind, url in SOURCES:
-        text = fetch(url, args.cache, name)
+        urls = [url] if isinstance(url, str) else url
+        text = fetch(urls, args.cache, name)
+        if text is None:
+            if not name.startswith("hagezi_"):
+                raise SystemExit(f"could not fetch {name}: {url}")
+            missing.append(name)
+            continue
         parse_source(name, kind, text, entries, dropped)
         log(f"source {name}: ok")
+    if missing:
+        text = previous_hagezi()
+        if not text:
+            raise SystemExit(f"could not fetch {', '.join(missing)} and there is no previous list")
+        parse_source("hagezi_previous", "plain", text, entries, dropped)
+        # "::warning::" shows up on the summary page of the GitHub Actions run
+        print(f"::warning::HaGeZi-listoja ei saatu ({', '.join(missing)}), "
+              "käytetään edellisen ajon nimiä", flush=True)
     for name, toks in dropped.items():
         log(f"unusable entries in {name} ({len(toks)}): {toks[:5]}")
 

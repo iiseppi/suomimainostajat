@@ -106,7 +106,11 @@ Huomioitavaa:
   vastaa HTTPS:ään, HTTP:hen eikä pingiin. Jos palvelin myöhemmin vastaa taas,
   merkintä palaa listalle seuraavassa ajossa.
 * Jos jokin lista kutistuisi yhdellä ajolla yli 25 %, ajo ei tallenna mitään, ja
-  edellisen yön listat jäävät voimaan.
+  edellisen yön listat jäävät voimaan. Sama koskee tilannetta, jossa lähdelistaa
+  ei saada haettua.
+* HaGeZin listat haetaan GitLabista, ja varalla ovat Codeberg ja GitHub. Jos
+  mikään niistä ei vastaa, ajo käyttää edellisen ajon HaGeZi-nimiä ja päivittää
+  muut listat normaalisti.
 * UniFi hakee listan itse valitsemallasi päivitysvälillä.
 
 ### Huomioitavaa
@@ -176,7 +180,7 @@ Kun muutos on masterissa, listat rakentuvat uudelleen automaattisesti.
 ## Lähteet
 
 * [harriko/suomimainostajat](https://github.com/harriko/suomimainostajat)
-* [HaGeZi DNS Blocklists](https://github.com/hagezi/dns-blocklists), native tracker -listat
+* [HaGeZi DNS Blocklists](https://gitlab.com/hagezi/mirror), native tracker -listat
 * [StevenBlack/hosts](https://github.com/StevenBlack/hosts)
 * [crazy-max/WindowsSpyBlocker](https://github.com/crazy-max/WindowsSpyBlocker)
 * [Disconnect](https://disconnect.me/), mainoslista `simple_ad.txt`
@@ -321,7 +325,11 @@ Notes:
   HTTP or ping. If the server answers again later, the entry returns in the next
   run.
 * If any list would shrink by more than 25% in one run, nothing is saved and the
-  previous lists stay in use.
+  previous lists stay in use. The same applies if a source list cannot be
+  fetched.
+* HaGeZi's lists come from GitLab, with Codeberg and GitHub as fallbacks. If none
+  of them answers, the run uses the HaGeZi names of the previous run and updates
+  the other lists as usual.
 * UniFi fetches each list by itself at the refresh interval you chose.
 
 ### Things to know
@@ -407,7 +415,7 @@ the change is on master, the lists are rebuilt automatically.
 ## Sources
 
 * [harriko/suomimainostajat](https://github.com/harriko/suomimainostajat)
-* [HaGeZi DNS Blocklists](https://github.com/hagezi/dns-blocklists), native tracker lists
+* [HaGeZi DNS Blocklists](https://gitlab.com/hagezi/mirror), native tracker lists
 * [StevenBlack/hosts](https://github.com/StevenBlack/hosts)
 * [crazy-max/WindowsSpyBlocker](https://github.com/crazy-max/WindowsSpyBlocker)
 * [Disconnect](https://disconnect.me/), ad list `simple_ad.txt`

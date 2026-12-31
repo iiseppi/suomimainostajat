@@ -30,7 +30,7 @@ myös toisella listalla. Niissäkään ei ole muiden lähteiden dataa.
 
 | Lähde | Lisenssi | Teksti |
 |---|---|---|
-| [HaGeZi DNS Blocklists](https://github.com/hagezi/dns-blocklists) | GPL-3.0 | [GPL-3.0.txt](GPL-3.0.txt) |
+| [HaGeZi DNS Blocklists](https://gitlab.com/hagezi/mirror) | GPL-3.0 | [GPL-3.0.txt](GPL-3.0.txt) |
 | [StevenBlack/hosts](https://github.com/StevenBlack/hosts) | MIT, lisäksi alilähteiden lisenssit | [MIT-StevenBlack.txt](MIT-StevenBlack.txt) |
 | [WindowsSpyBlocker](https://github.com/crazy-max/WindowsSpyBlocker) | MIT | [MIT-WindowsSpyBlocker.txt](MIT-WindowsSpyBlocker.txt) |
 | [Disconnect](https://disconnect.me/), mainoslista [`simple_ad.txt`](https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt) | GPL-3.0 (tiedoston otsakkeen mukaan) | [GPL-3.0.txt](GPL-3.0.txt) |
