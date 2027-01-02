@@ -1134,14 +1134,10 @@ assoc-msdk-us.amazon-adsystem.com
 *.assoc-msdk-us.amazon-adsystem.com
 at-ad-lgsmartad-com.aws-prd.net
 *.at-ad-lgsmartad-com.aws-prd.net
-at-gamma-us-east.amazon-adsystem.com
-*.at-gamma-us-east.amazon-adsystem.com
 at-info-lgsmartad-com.aws-prd.net
 *.at-info-lgsmartad-com.aws-prd.net
 at-rdx2-lgtvsdp-com.aws-prd.net
 *.at-rdx2-lgtvsdp-com.aws-prd.net
-at-us-east.amazon-adsystem.com
-*.at-us-east.amazon-adsystem.com
 at.tv.global.mi.com
 *.at.tv.global.mi.com
 atfe.amazon-adsystem.com
@@ -3628,8 +3624,6 @@ log19-applog-useast5.us.tiktokv.com
 *.log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
 *.log19-normal-alisg.tiktokv.com
-log19-normal-alisg.tiktokv.com.www.sterenwifi.com
-*.log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 *.log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com

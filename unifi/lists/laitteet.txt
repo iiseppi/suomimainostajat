@@ -395,7 +395,6 @@ apisnd.heytapmobi.com
 apm-ap.yun.hihonor.com
 apm-eu.yun.hihonor.com
 apm-fr.yun.hihonor.com
-apm-ru.yun.hihonor.com
 apm-sg.yun.hihonor.com
 apm.yun.hihonor.com
 app-events.infoapps.apple.com
@@ -586,6 +585,7 @@ bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 c-bingapis-com.dual-a-0034.a-msedge.net
+c-ring-fallback.msedge.net
 c-ring.msedge.net
 c.amazon-adsystem.com
 c.ar.msn.com
@@ -1126,7 +1126,6 @@ frontier.capcutw.us.edgesuite.net
 frontier.us.capcut.com
 g-api-eu.ekatox.com
 g-api-in.ekatox.com
-g-api-ru.ekatox.com
 g00.msn.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
@@ -1550,7 +1549,6 @@ log-dr16-normal-useastred.tiktokv.eu
 log-dra.platform.hihonorcloud.com
 log-drcn.platform.hihonorcloud.com
 log-dre.platform.hihonorcloud.com
-log-drru.platform.hihonorcloud.com
 log-eap-in.coloros.com
 log-eap-sg.coloros.com
 log-eap.coloros.com
@@ -1598,7 +1596,6 @@ log19-applog-useast1a.tiktokv.com
 log19-applog-useast2a.tiktokv.com
 log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
-log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com
 log19-normal-useast2a.tiktokv.com
@@ -1696,7 +1693,6 @@ marketing.services.apple
 mas-sdk-cn.amazon-adsystem.com
 mas-sdk-eu.amazon-adsystem.com
 mas-sdk.amazon-adsystem.com
-matomo.samsungsdibs.at
 mcs-i18n.tiktok.com
 mcs-ie.tiktokw.eu
 mcs-ie2.tiktokw.eu
@@ -2325,7 +2321,6 @@ rtlog58-normal-useast2a.tiktokv.com
 rtlog58-normal-ycru.tiktokv.com
 rtlog58-normal.tiktokv.com
 rtmpott.pandora.xiaomi.com
-ru-ad-lgsmartad-com.aws-prd.net
 ru-album-api.vivoglobal.com
 ru-analyzer-appstore.vivoglobal.com
 ru-api-stsdk.vivoglobal.com
@@ -2346,7 +2341,6 @@ ru-ctdbprt-stsdk.vivoglobal.com
 ru-err-up.vivoglobal.com
 ru-exstsdk.vivoglobal.com
 ru-feedback.xmpush.global.xiaomi.com
-ru-info-lgsmartad-com.aws-prd.net
 ru-miuilog.sms.intl.xiaomi.com
 ru-monitor-stsdk.vivoglobal.com
 ru-nrt-stsdk.vivoglobal.com
@@ -2367,7 +2361,6 @@ ru-timesync.vivoglobal.com
 ru-vcode-api.vivoglobal.com
 ru-vcode-od.vivoglobal.com
 ru-vcode-or.vivoglobal.com
-ru.ekatox.com
 ru.feedback.xmpush.global.xiaomi.com
 ru.tv.global.mi.com
 rum.ap-northeast-1.amazonaws.com

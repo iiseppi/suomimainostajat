@@ -17,10 +17,8 @@ acsseo.com
 ad-center.com
 ad-tech.com
 ad.980x.com
-ad.f1cd.ru
 ad.mgd.de
 ad.onad.eu
-ad.playground.ru
 ad.top50.to
 ad.twitchguru.com
 ad2.linxcz.cz
@@ -105,10 +103,10 @@ banner.webmersion.com
 bannercommunity.de
 bannerflow.com
 bannerhost.com
+bannerlandia.com.ar
 bannermarkt.nl
 banners.apnuk.com
 bannertesting.com
-bcfads.com
 bcmediagroup.com
 berp.com
 best-top.ro
@@ -118,6 +116,7 @@ bitads.net
 blast4traffic.com
 blogrush.com
 blutrumpet.com
+boom.ro
 branovate.com
 brickandmobile.com
 british-banners.com
@@ -127,6 +126,7 @@ buzzonclick.com
 bvalphaserver.com
 callfire.com
 callloop.com
+cashlayer.com
 casinotreasure.com
 cbmall.com
 cbx.net
@@ -159,7 +159,6 @@ ctnetwork.hu
 cubics.com
 deanmediagroup.com
 direct-xxx-access.com
-directivepub.com
 directtrack.com
 displayadsmedia.com
 displaypagerank.com
@@ -200,6 +199,7 @@ gtsmobi.com
 guppymedia.com
 heias.com
 heywire.com
+hidden.gogoceleb.com
 hit.bg
 hitcents.com
 hitexchange.net
@@ -256,6 +256,7 @@ media-servers.net
 mediaarmor.com
 mediabrix.com
 mediashakers.com
+megago.com
 meltdsp.com
 metanetwork.net
 metaresolver.com
@@ -343,6 +344,7 @@ rtbidder.net
 sageanalyst.net
 scientiamobile.com
 searchfeast.com
+senddroid.com
 sensenetworks.com
 service1.adten.de
 sessionm.com
@@ -350,6 +352,7 @@ sexadvertentiesite.nl
 sexystat.com
 sezwho.com
 sharepointads.com
+siccash.com
 signalhq.com
 simpletexting.com
 sitemerkezi.net
@@ -368,6 +371,7 @@ takru.com
 tapgen.com
 tapsense.com
 tatango.com
+thebugs.ws
 therichkids.com
 thinknear.com
 todacell.com
@@ -407,9 +411,7 @@ warp.ly
 wda.com
 webmasterplan.com
 webmasterplan.de
-webstats4u.com
 whispa.com
-wmirk.ru
 wtlive.com
 www.banner-link.com.br
 xclicks.net
